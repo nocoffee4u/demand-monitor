@@ -80,8 +80,8 @@
     {
       "name": "facebook_manual",
       "status": "PARTIAL",
-      "detail": "5 weekly groups + 1 monthly (NOT_DUE); all 5 Joined; all PARTIAL; 3 themes; T1 display-cover flag. Weekly 2026-11-23 read (weekly-fb-2026-11-23), Grant personal Meta, read-only, no checkpoint. T1 Rad display cover for weather/transport (FLAG, supports SUN-01; Wengrod Nov 12 + Osslund 'printed' display cover comment; older Bemis/Pardo support); T2 Rad OEM parts scarcity WATCH/log (console band, UI Remote 400-00683 backorder - not a clamp break, kickstand OOS); T3 Aventon cargo/rack fit later-candidate WATCH. Weekday signals now carry the 9 sig-fb-2026-11-23-* rows (replacing the 2 sig-fb-*-2026-11-16 carry). Theme flag is not an alert-routing condition -> alert_user false.",
-      "last_ok": "2026-11-23T17:50:00Z",
+      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE); PARTIAL. Weekly 2026-11-30 read (weekly-fb-2026-11-30), Grant personal Meta, read-only, no checkpoint; 4 weekly Joined (Troubleshooters join not re-checked, search loaded); all 5 weekly PARTIAL; 0 in-window accessory posts. Near NOTHING_NEW: 3 weak WATCH themes, no flag - T1 Aventure-2 fender vibration (Crocker 4/12, date undetermined, repeat); T2 Rad small plastic part breaks (Troubleshooters, all undated; no UI remote clamp break confirmed); T3 pre-window supporting (Herman console band; Wengrod hitch-rack covers already logged 11-23). Weekday signals now carry 7 sig-fb-2026-11-30-* rows (replacing 6 sig-fb-2026-11-23 carry rows; the 3 sig-fb-2026-11-23 rad_display_cover rows kept as rad_display_cover card evidence). alert_user false.",
+      "last_ok": "2026-11-30T17:30:00Z",
       "consecutive_failures": 0,
       "owner": "manual"
     },
