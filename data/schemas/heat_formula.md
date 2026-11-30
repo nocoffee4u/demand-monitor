@@ -69,3 +69,10 @@ Notes:
 - `competition_proxy` retained (= `competition_density`) for older UI readers.
 - `evidence_7d` = demand-role supporting signals in last 7d (**excludes** Etsy/MW competition rows).
 - Stitch helper: `tools/stitch_heat_v2.py`.
+
+
+## Score overrides (from 2026-11-30)
+
+Boss-approved pins and card rules live in `config/score_overrides.yaml`, with LFMB stock-state in `data/scored/oem_gap_state.json`. Helper: `tools/apply_score_overrides.py`.
+
+Use this when a weekday run would otherwise copy or recompute a score that undoes a Boss decision (for example `rad_large_front_mounted_basket` `oem_gap=0` until 3 straight US OOS run-days, or carrying `rad_display_cover`). For held cards, change only the approved term and apply the v2 formula delta to the held `unmet_demand`; do not replace a held Pulse score with a full `stitch_heat_v2` rescore of stored counts.

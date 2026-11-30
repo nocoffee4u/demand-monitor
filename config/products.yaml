@@ -37,6 +37,14 @@ products:
     keywords: ["radrover display cover", "rad power screen cover", "radrover 6 sun hood", "ebike display rain cap", "rad ui clasp cover"]
     category: rad_power_bikes
 
+  # Distinct from the left-pad glare hood (SOMO-RAD-SUN-01). Center-screen
+  # weather / hitch-rack cover; scored as rad_display_cover. See
+  # config/score_overrides.yaml (Boss 2026-11-30).
+  - name: "Rad center-screen display cover (weather / hitch-rack)"
+    key: rad_display_cover
+    keywords: ["rad display cover", "rad power screen cover", "rad hitch rack display cover", "rad city display protector", "ebike display rain cover"]
+    category: rad_power_bikes
+
   - name: "Rad rack pannier adapter"
     keywords: ["radrunner pannier adapter", "radwagon pannier hook", "rad power ortlieb adapter", "fat rack pannier adapter"]
     category: rad_power_bikes
