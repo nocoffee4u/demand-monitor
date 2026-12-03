@@ -1,0 +1,15 @@
+{
+  "rad_large_front_mounted_basket": {
+    "opportunity_id": "opp-5a782a21",
+    "oem_gap": 0,
+    "approved_on": "2026-11-30",
+    "approved_by": "Boss",
+    "apply_method": "held_baseline_plus_oem_gap_formula_delta",
+    "revert_after_oos_run_days": 3,
+    "oos_run_days": 0,
+    "last_us_stock": "IN",
+    "last_run_id": "weekday-2026-12-03",
+    "last_ts": "2026-12-03T09:00:00-07:00",
+    "note": "US Large Front-Mounted Basket IN at $119 on 2026-11-26, 2026-11-27, and 2026-11-30. oem_gap set to 0 on Boss approval 2026-11-30. Increment oos_run_days only on weekday runs where the US catalog shows this handle unavailable; reset to 0 when it is in stock. After 3 straight OOS run-days, set oem_gap back to 1 and apply the same formula-delta method in reverse to the held unmet_demand. | 2026-12-03: US LFMB IN $119 (products.json + product .js available=true ~09:00 MST) -> oos_run_days stays 0; oem_gap stays 0."
+  }
+}

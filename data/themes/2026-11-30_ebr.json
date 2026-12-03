@@ -1,0 +1,20 @@
+{
+  "id": "theme-ebr-2026-11-30",
+  "ts": "2026-11-30T16:00:00Z",
+  "window": "weekly-ebr-2026-11-30",
+  "sources_readable": [
+    "ebr_forum",
+    "electricbikereport"
+  ],
+  "sources_failed": [],
+  "nothing_new": true,
+  "compared_to": "2026-11-23_ebr",
+  "notes": "Weekly EBR dig 2026-11-30: Rad board RSS forums.electricbikereview.com/forum/rad-power-bikes/index.rss OK (HTTP 200, 50 items), newest Rad activity still 2026-07-30. Accessories RSS OK (50): newest 2026-11-26 GCN bike-lights primer; no accessory-demand threads. Baseline threads (59274, 58473, 56621, 13196, 57670) HTTP 200, no new posts. NOTHING_NEW vs 2026-11-23_ebr. Electric Bike Report: homepage + feed OK (100 items); new since 11-16 are bike reviews, Weekly Recharge Ep 110 and Black Friday deals, no Rad accessory gap. Context mon_d85e4369 / mon_d44aec3d: context_paid_abandoned (paused since 2026-09-22) - SKIPPED. nothing_new is vs prior accessory themes only, not a dark-source claim.",
+  "themes": [],
+  "liability_notes_not_themes": [
+    "UL certified replacement battery packs (delivery early Oct 2026) - battery liability",
+    "CPSC battery recall thread - liability",
+    "Infinite Battery mount tutorial - battery/mount liability",
+    "Rad January funding / Rad Life Mobility crowdfunding - funding chatter"
+  ]
+}

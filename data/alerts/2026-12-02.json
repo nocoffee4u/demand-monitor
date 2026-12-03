@@ -1,0 +1,54 @@
+{
+  "ts": "2026-12-02T09:00:00-07:00",
+  "run_id": "weekday-2026-12-02",
+  "alert_user": false,
+  "reason": "no_alert_rule_met_quiet_day_black_friday_list_prices_recorded_only",
+  "summary": "No alert. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). No important source went dark or recovered (all statuses unchanged vs 12-01; Rad catalog interstitial did not recur). Black Friday ended: list-price changes recorded only. rad_display_cover hold-vs-KEEP_HUNTING Boss decision still pending (default hold WATCH applied) — not re-alerted.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA curl 200 on all Rad URLs ~09:00 MST; 12-01 transient interstitial did not recur",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser-UA curl 200; 3 handles gone (hitch rack + 2 BF Thule bundles)",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "curl 9/9 SERPs + 3/3 DPs 200 first attempt (2nd OK day)",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser-UA 200 (2nd clean day)"
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-11-30 (7 sig-fb-2026-11-30 + 3 retained sig-fb-2026-11-23 rad_display_cover rows)",
+  "lfmb_restock_days_in": 5,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [
+    {
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover",
+      "asked": "2026-12-01",
+      "question": "hold WATCH (recommended) or KEEP_HUNTING",
+      "default_applied": "hold WATCH",
+      "re_alerted": false
+    }
+  ],
+  "rad_oem_cloudflare_tripwire": "clear (no interstitial 12-02)",
+  "black_friday": "ended 2026-12-01; 20 US / 15 CA list-price changes recorded only, no re-score; banner now Order by 12/13 for Holiday Delivery",
+  "boss_message": "FYI, weekday-2026-12-02: quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user false. STILL OPEN from 12-01: rad_display_cover (opp-2aab8777) hold WATCH vs KEEP_HUNTING — nothing landed on bot/signal-hunt or config/score_overrides.yaml, so the default (hold WATCH) stays applied; no new buyer evidence today. (1) Rad catalog clean: browser-UA curl HTTP 200 on every Rad US/CA/support/Aventon URL ~09:00 MST — the 12-01 'Verifying your connection' interstitial did not recur → rad_oem OK. Black Friday ended 12-01 and the list prices came back as expected — 20 US / 15 CA price changes RECORDED ONLY, no re-score: Cargo Net $14→$20, Cargo Straps $18→$25, roll-top liners $61→$87 / $48→$69, consoles $90→$129 / $69→$99, bags/mitts/pegs/Deckhand up; bikes RadRunner/Plus/Max each $100 LOWER ($1,399/$1,699/$2,199), RadExpand 5 Plus $1,899 and Radster Road/Trail $1,999 higher. Banner is now 'Order by 12/13 for Holiday Delivery'. 0 US/CA stock flips. LFMB IN $119 day 5; SFMB IN day 16; rack-mount Small Basket IN day 13; all RadRunner passenger SKUs OOS; wave 26/31; US OOS 38; CA 46. (2) Amazon OK 2nd day (curl 9/9 SERPs + 3/3 DPs first attempt; 1–3★ streak 0, no tripwire). 2 first-seen Rad-named ASINs, competition only: B0HSS1NTN6 (RadCity 3 power-brick mount $28 — new ASIN for the product seen 12-01) and B0FXWNP5V2 (RadRunner Plus wide seat cushion $47.99). Line and Ride Rad liner still Currently unavailable (day 3); organizer SERP still 0 rigid inserts. (3) Aventon 402 products (3 gone: Aventon Hitch Rack $449.99 + 2 Black Friday Thule bundles), post-BF bike price changes, 6 flips none Path A; help via Zendesk API OK, 0 updated. (4) Etsy OK day 21 (only a Milwaukee drill-insert keyword false positive dropped + generic insert churn 1684→1663). EBR forum 0 new; Electric Bike Report OK (0 new, 1 deals post re-dated). YouTube 0 newly posted (2 in / 1 out rank churn; 0 comments since 12-01; 4 clamp searches 0 relevant). Yotpo STALE day 46; MakerWorld BLOCKED day 39; Printables/eBay BLOCKED day 47 (fill-in: nothing new). FB carry unchanged (7 sig-fb-2026-11-30 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "Not urgent — weekday hunt 2026-12-02 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-02.jsonl + .csv (+ youtube_2026-12-02.jsonl); data/source_health/2026-12-02_weekday.csv + .json; data/scored/heat_2026-12-02.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-02, OOS run-days 0); data/opportunities/2026-12-02.csv + .jsonl; data/teardowns/2026-12-02.csv; data/invent/invent_candidates_2026-12-02.csv; data/alerts/2026-12-02.json. Changes vs 12-01: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision still pending, default hold). Signals: 56 rows = 15 hunt (12-01's one-off sig-etsy-teardown-display-cover row is not repeated) + 10 carried FB rows (7 sig-fb-2026-11-30-* + 3 sig-fb-2026-11-23 display-cover rows, byte-identical) + 31 YouTube. All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health: all statuses unchanged vs 12-01 (27 sources); makerworld BLOCKED 38→39; rad_yotpo STALE 45→46; printables/ebay BLOCKED 46→47; rad_oem/oem_help_rad/aventon_oem OK with no interstitial today; facebook_manual PARTIAL carried from weekly FB 11-30. Rad US: 0 flips, Black Friday ended → 20 US / 15 CA list-price changes (record only; e.g. Cargo Net $20, Cargo Straps $25, liners $87/$69; RadRunner bikes $100 lower), US OOS 38. Invent: cargo tie-down oem_price now 20.00/25.00 (list).",
+  "user_alert_draft": ""
+}
