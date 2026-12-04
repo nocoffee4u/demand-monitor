@@ -19,6 +19,10 @@ Usage:
   Optional: --opportunities data/opportunities/YYYY-MM-DD.csv
             (keeps unmet_demand / competition_density in sync for
              overridden and carried cards; does not rewrite summaries)
+  Optional: --alerts data/alerts/YYYY-MM-DD.json
+            (moves cards whose decision.state is RESOLVED out of
+             pending_boss_decisions into resolved_boss_decisions, so a
+             carried alerts file stops reporting them as open Boss asks)
 """
 from __future__ import annotations
 
@@ -106,6 +110,7 @@ def main() -> None:
     ap.add_argument("--run-id", default="")
     ap.add_argument("--ts", default="")
     ap.add_argument("--opportunities", default="")
+    ap.add_argument("--alerts", default="")
     args = ap.parse_args()
 
     cfg = _load_yaml(Path(args.overrides))
@@ -205,7 +210,37 @@ def main() -> None:
                 r["competition_density"] = by_key[pk]["competition_density"]
         _write_csv(Path(args.opportunities), of, orows, ocrlf)
 
+    if args.alerts:
+        clear_resolved_decisions(Path(args.alerts), cfg)
+
     print(f"wrote {args.heat} n={len(uniq)}")
+
+
+def resolved_decisions(cfg: dict) -> dict:
+    out = {}
+    for key, card in (cfg.get("cards") or {}).items():
+        dec = (card or {}).get("decision") or {}
+        if str(dec.get("state", "")).upper() == "RESOLVED":
+            out[key] = dict(dec, opportunity_id=card.get("opportunity_id", ""), product_key=key)
+    return out
+
+
+def clear_resolved_decisions(path: Path, cfg: dict) -> None:
+    resolved = resolved_decisions(cfg)
+    if not resolved or not path.exists():
+        return
+    data = json.loads(path.read_text())
+    pending = data.get("pending_boss_decisions") or []
+    keep = [p for p in pending if p.get("product_key") not in resolved]
+    done = data.get("resolved_boss_decisions") or []
+    have = {d.get("product_key") for d in done}
+    for key, dec in resolved.items():
+        if key not in have:
+            done.append({k: (str(v) if not isinstance(v, (bool, int, float)) else v) for k, v in dec.items()})
+    data["pending_boss_decisions"] = keep
+    data["resolved_boss_decisions"] = done
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    print(f"alerts: {len(pending) - len(keep)} resolved Boss decision(s) cleared", file=sys.stderr)
 
 
 if __name__ == "__main__":

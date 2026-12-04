@@ -101,6 +101,17 @@ cards:
       - sig-fb-2026-11-23-rad-diy-display-cover-stored-bikes-pardo  # WTB: Sep 18 2025 couldn't find a cover
       - sig-fb-2026-11-23-rad-city5-display-plastic-protector-broke-bemis  # supporting pain only (not in wtb/diy)
     do_not_count_as_sun01_support: true
+    decision:
+      state: RESOLVED
+      hold: WATCH
+      question: hold WATCH or KEEP_HUNTING (asked 2026-12-01)
+      decided: 2026-12-01
+      decided_by: Boss
+      resent: 2026-12-04
+      alert_user: false
+      gap_note: Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.
+      re_raise_only_if: New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.
+      pending_boss_decision: false   # tools/apply_score_overrides.py --alerts drops it from pending_boss_decisions
 
 launch_three:
   - SOMO-RAD-SUN-01
