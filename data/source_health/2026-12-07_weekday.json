@@ -80,8 +80,8 @@
     {
       "name": "facebook_manual",
       "status": "PARTIAL",
-      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE); PARTIAL. Weekly 2026-11-30 read (weekly-fb-2026-11-30), Grant personal Meta, read-only, no checkpoint; 4 weekly Joined (Troubleshooters join not re-checked, search loaded); all 5 weekly PARTIAL; 0 in-window accessory posts. Near NOTHING_NEW: 3 weak WATCH themes, no flag - T1 Aventure-2 fender vibration (Crocker 4/12, date undetermined, repeat); T2 Rad small plastic part breaks (Troubleshooters, all undated; no UI remote clamp break confirmed); T3 pre-window supporting (Herman console band; Wengrod hitch-rack covers already logged 11-23). Weekday signals now carry 7 sig-fb-2026-11-30-* rows (replacing 6 sig-fb-2026-11-23 carry rows; the 3 sig-fb-2026-11-23 rad_display_cover rows kept as rad_display_cover card evidence). alert_user false.",
-      "last_ok": "2026-11-30T17:30:00Z",
+      "detail": "5 weekly groups + 1 monthly (All Brands monthly DUE on first Monday and run today); PARTIAL. Weekly 2026-12-07 read (weekly-fb-2026-12-07), Grant personal Meta, read-only, no checkpoint; all 6 Joined; all 5 weekly PARTIAL + monthly PARTIAL; near NOTHING_NEW, no flag. 1 in-window log-only signal: Aventon Bikes Dec 7 Level 2 rear-fender screw size ask (OEM screw bag exists). Themes: T1 Aventon fender hardware/vibration log-only WATCH (Level 2 screw ask + pre-window Crocker A2 vibration Oct 9, likely rotor); T2 monthly_watch All Brands, no transferable-generic hits. No UI remote clamp break; 0 in-window Aventure search hits. Weekday signals now carry 1 sig-fb-2026-12-07-* row (replacing 7 sig-fb-2026-11-30 carry rows; the 3 sig-fb-2026-11-23 rad_display_cover rows kept as rad_display_cover card evidence). alert_user false.",
+      "last_ok": "2026-12-07T17:15:00Z",
       "consecutive_failures": 0,
       "owner": "manual"
     },
