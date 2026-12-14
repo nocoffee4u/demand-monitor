@@ -1,0 +1,87 @@
+{
+  "ts": "2026-12-14T17:10:00Z",
+  "run_id": "weekly-fb-2026-12-14",
+  "alert_user": false,
+  "alert_reason": "",
+  "compared_to": "2026-12-07_fb",
+  "sources": [
+    {
+      "name": "fb_1654952334789041",
+      "status": "OK",
+      "detail": "Joined; post timestamps hidden by Facebook (dates from first-comment timestamps). ?sorting=CHRONOLOGICAL worked; ~75 top-level posts loaded back to ~Nov 2 (covers Dec 7-14). In-window mostly batteries/controllers/error codes/throttles; 0 in-window accessory hits. Outside window (~Dec 4-6): RR+ console rubber band replacement (repeat), kickstand exploded/OOS (repeat; structural), rear rack for Thule Yepp OOS.",
+      "group_name": "Rad Power Bikes Owners Community",
+      "group_id": "1654952334789041",
+      "cadence": "weekly",
+      "legacy_key": "facebook_rpboc",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "posts_loaded": 75,
+      "search_hits": null
+    },
+    {
+      "name": "fb_629167654165317",
+      "status": "OK",
+      "detail": "Joined; post timestamps hidden by Facebook (dates from first-comment timestamps). URL sort param ignored; 'New posts' chosen via sort control. ~40 posts back to ~Oct 13; only ~4 in window (reels, an ad, a seller post). 0 accessory hits.",
+      "group_name": "Rad Power Bike Upgrades",
+      "group_id": "629167654165317",
+      "cadence": "weekly",
+      "legacy_key": "facebook_upgrades",
+      "url": "https://www.facebook.com/groups/629167654165317",
+      "posts_loaded": 40,
+      "search_hits": null
+    },
+    {
+      "name": "fb_860508022428626",
+      "status": "OK",
+      "detail": "Joined; post timestamps hidden by Facebook (dates from first-comment timestamps). 'New posts' via sort control; ~38 posts back to ~Dec 2. No relevant accessory demand in window.",
+      "group_name": "Aventon Bikes",
+      "group_id": "860508022428626",
+      "cadence": "weekly",
+      "legacy_key": "facebook_aventon",
+      "url": "https://www.facebook.com/groups/860508022428626",
+      "posts_loaded": 38,
+      "search_hits": null
+    },
+    {
+      "name": "fb_333458264803610",
+      "status": "PARTIAL",
+      "detail": "Joined; post timestamps hidden by Facebook (dates from first-comment timestamps). 'New posts' via sort control; ~45 posts back to ~Nov 30 (target ~60; PARTIAL on count, window covered). In-window ~Dec 11: phone arm-band powerbank holder (11 likes, 8 comments) and rear-rack upgrade/Topeak link (2 likes, 1 comment) - weak, log-only. 8 searches run; search results undated (recurring cup-holder and small-item basket asks, fender, mount/rack, clip). 0 in-window flag-class hits.",
+      "group_name": "Aventon Aventure Owners",
+      "group_id": "333458264803610",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "posts_loaded": 45,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_2677348212546303",
+      "status": "OK",
+      "detail": "Joined; post timestamps hidden by Facebook (dates from first-comment timestamps). Keyword search 7 terms, ~5-6 results each, results undated; New posts feed sparse (mostly admin welcomes). Nothing in window clearly accessory-related. Peter S. clip-on battery-top/charge-port cover (10 reactions, 38 comments; likely old Jan 2023 post) and Helen Missy B. City 5 protector (already logged) re-surfaced. No display/remote clamp breaks seen.",
+      "group_name": "Rad Power Bike Troubleshooters",
+      "group_id": "2677348212546303",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "posts_loaded": null,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_746195242754268",
+      "status": "NOT_DUE",
+      "detail": "monthly_watch; not due this week (ran 2026-12-07). Next due Mon 2027-01-04.",
+      "group_name": "eBikes All Brands Group",
+      "group_id": "746195242754268",
+      "cadence": "monthly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/ebikesallbrandsgroup",
+      "posts_loaded": null,
+      "search_hits": null
+    },
+    {
+      "name": "facebook_groups",
+      "status": "OK",
+      "detail": "5/5 weekly read and Joined (4 OK + Aventure Owners PARTIAL on post count, window covered); All Brands monthly NOT_DUE (next 2027-01-04). Post timestamps hidden by Facebook (first-comment dates). 0 in-window flag-class hits; 2 weak in-window Aventure log-only posts; near NOTHING_NEW, flag=false; no AUTH/checkpoint; alert_user=false",
+      "cadence": "weekly"
+    }
+  ]
+}
