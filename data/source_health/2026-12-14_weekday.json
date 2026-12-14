@@ -1,7 +1,7 @@
 {
   "ts": "2026-12-14T09:00:00-07:00",
   "run_id": "weekday-2026-12-14",
-  "alert_user": true,
+  "alert_user": false,
   "sources": [
     {
       "name": "rad_oem",
@@ -223,6 +223,5 @@
       "consecutive_failures": 55,
       "owner": "forecasting"
     }
-  ],
-  "merged_remote_alert": true
+  ]
 }
