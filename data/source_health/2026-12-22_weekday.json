@@ -1,0 +1,227 @@
+{
+  "ts": "2026-12-22T09:00:00-07:00",
+  "run_id": "weekday-2026-12-22",
+  "alert_user": false,
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "detail": "products.json HTTP 200 US (all + accessories + spare-parts = 145 unique handles; 0 new / 0 gone vs 12-21; 0 product flips, 0 variant flips, 0 price changes; US OOS 8; LFMB IN $119 day 19, SFMB IN d30, RadRover rear rack still OOS; lfmb.js byte-identical) + CA radpowerbikes.ca HTTP 200 (139 handles, 0 flips, 0 price changes, OOS 46). No Cloudflare interstitial.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "ebr_forum",
+      "status": "OK",
+      "detail": "Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) + 7 keyword searches HTTP 200 OK. 0 new threads vs 12-21 (Rad newest Thu 30 Jul 2026; Accessories newest Sat 12 Dec 2026).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting",
+      "ts": "2026-12-21T09:00:00-07:00"
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "detail": "electricbikereport.com/feed: browser-UA curl HTTP 200, 100 items, 0 new vs 12-21 (newest Sun 20 Dec 2026).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting",
+      "ts": "2026-12-21T09:00:00-07:00"
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "detail": "OK (8th straight OK day) after round-2/3 retries. Box curl (browser UA + cookie jar, no proxy/stealth): round 1 2/9 SERPs, round 2 2/7 SERPs, round 3 remaining 5/5 SERPs + 3/3 DPs -> 9/9 SERPs + 3/3 DPs OK. 1-3* blocked streak 0. 13 first-seen named ASINs on basket organizer SERP (12 generic SEO-cloned front baskets at $42.38/$68.99 with 0 reviews + B0G23MVTLZ $32.99 Small Front Basket Base Plate with 0 reviews; none Path A demand).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "OK",
+      "detail": "curl DP HTTP 200 with real product markup on all 3 in round 3 (B0FNL2Q87Q, B0FLTJHDXG, B0HHS1YVDK).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "detail": "openapi.etsy.com v3 listings/active keyword search HTTP 200 on all 21 query groups (35th OK day after the 11-03 outage; 1 count change vs 12-21: basket_organizer_insert 1750->1759, generic non-Rad). Competition only.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "makerworld",
+      "status": "BLOCKED",
+      "detail": "HTTP 403 on 13/13 searches (day 53 after 10-09 re-block). Competition counts carried from teardowns (MW 632673 RAD PAS C etc.).",
+      "last_ok": null,
+      "consecutive_failures": 52,
+      "owner": "forecasting"
+    },
+    {
+      "name": "x",
+      "status": "SKIPPED",
+      "detail": "OFF by Boss rule — not fetched.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "detail": "youtube_scan.py 7/7 searches OK; 29 signals (3 new / 5 gone video ids vs 12-21, all 2020-2023; 0 videos posted since 12-21); yt_comments.py OK (7 recent comments, 0 new).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "facebook_manual",
+      "status": "OK",
+      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE, next 2027-01-04); OK. Weekly 2026-12-21 read (weekly-fb-2026-12-21, commit ea3f89d9) carried: 5 sig-fb-2026-12-21 + 3 sig-fb-2026-11-23 = 8 FB rows, byte-identical; no new rad_display_cover hitch-rack/rain asks.",
+      "last_ok": "2026-12-21T17:10:00Z",
+      "consecutive_failures": 0,
+      "owner": "manual"
+    },
+    {
+      "name": "reddit",
+      "status": "SKIPPED",
+      "detail": "Retired — no Reddit API; do not scrape (Reddit results excluded from WebSearch)",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "context_dev",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — paid Context.dev abandoned 2026-09-22. All context_* SKIPPED. NEVER DOWN, never alert.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_rad_oem",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — free OEM products.json used instead. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_amazon",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — free Amazon WebFetch used under amazon instead. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_ebr",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned - weekly 2026-11-09: mon_d85e4369 paused since 2026-09-22 (not called). Free EBR RSS used under ebr_forum. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context",
+      "ts": "2026-11-02T09:05:00-07:00"
+    },
+    {
+      "name": "context_ebr_report",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned - weekly 2026-11-09: mon_d44aec3d paused since 2026-09-22 (not called). Free Report feed used under electric_bike_report. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context",
+      "ts": "2026-11-02T09:05:00-07:00"
+    },
+    {
+      "name": "amazon_reviews_rad",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned (Context-backed alias). Free Amazon attempt recorded under amazon. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "amazon_reviews_aventon",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "google_reviews",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "google_reviews_rad",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "google_reviews_aventon",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "oem_help_rad",
+      "status": "OK",
+      "detail": "https://www.radpowerbikes.com/pages/support HTTP 200 with browser UA (no Cloudflare interstitial). Visible text byte-identical to 12-21.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "oem_help_aventon",
+      "status": "PARTIAL",
+      "detail": "Official Zendesk Help Center API only (Boss-approved switch 2026-10-16; HTML home page not attempted). Day 4 PARTIAL, further recovering: articles count 634 (up from 610 on 12-21, 242 on 12-18, 0 on 12-17; baseline 682 on 12-16); basket search 17 (unchanged vs 17 on 12-21). Secondary source.",
+      "last_ok": "2026-12-16T09:00:00-07:00",
+      "consecutive_failures": 3,
+      "owner": "forecasting"
+    },
+    {
+      "name": "rad_yotpo",
+      "status": "STALE",
+      "detail": "Store-wide POST filter.json OK (total 67,899 unchanged; newest still 2026-04-15 id 830222856; per-star 1/2/3 newest 2025-12-06/02/04; 15 accessory feeds 8,537 unchanged). STALE day 60.",
+      "last_ok": "2026-09-28T09:20:00-07:00",
+      "consecutive_failures": 59,
+      "owner": "forecasting"
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "detail": "products.json pages 1+2 = 419 products (0 new / 0 gone vs 12-21), browser-UA curl 200 (no Cloudflare). 0 price changes. 4 variant flips (level-4-adv-ebike, aventon-fender-hardware, aventon-integrated-headlight, aventon-headset-1), none Path A.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "printables",
+      "status": "BLOCKED",
+      "detail": "HTTP 403 on search (day 61); web-search fill-in 2026-12-22 shows only known items (Radrover 6+ Display Covers and UI Bracket 995999, Radrunner Front Rack QR Eurobox 146242, Pannier Adapter 1094389).",
+      "last_ok": null,
+      "consecutive_failures": 60,
+      "owner": "forecasting"
+    },
+    {
+      "name": "ebay",
+      "status": "BLOCKED",
+      "detail": "Sold search HTTP 403 (day 61); 2026-12-22 web-search fill-in shows only known items (HODSON MADE Rad LCD Display Upgrade cover 335373024998, Charger Wall Mount 275296422045).",
+      "last_ok": null,
+      "consecutive_failures": 60,
+      "owner": "forecasting"
+    }
+  ]
+}
