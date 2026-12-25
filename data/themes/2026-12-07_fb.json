@@ -1,0 +1,37 @@
+{
+  "id": "theme-fb-2026-12-07",
+  "ts": "2026-12-07T17:15:00Z",
+  "window": "weekly-fb-2026-12-07",
+  "sources_readable": [
+    "fb_1654952334789041",
+    "fb_629167654165317",
+    "fb_860508022428626",
+    "fb_333458264803610",
+    "fb_2677348212546303",
+    "fb_746195242754268"
+  ],
+  "sources_failed": [],
+  "nothing_new": false,
+  "compared_to": "2026-11-30_fb",
+  "notes": "Verdict NEAR NOTHING_NEW / PARTIAL: 1 weak log-only WATCH theme (Aventon fender hardware) + monthly_watch All Brands with no transferable hits; none flagged; alert_user=false. Personal Meta as Grant, read-only; no login/2FA/captcha/checkpoint; no SoMo page/account touched. All 6 groups Joined (5 weekly + monthly eBikes All Brands, DUE on first Monday 2026-12-07 and run). All 5 weekly PARTIAL: rpboc ignored chronological sort (activity order, ~15 top-level posts back to Sept, only 1 in-window post: RadRover 6+ error code help Dec 6, no accessory hit); Upgrades ~8 posts, newest Nov 15, nothing in window; Aventon Bikes ~12 posts back to ~Nov 28, roughly chronological (in-window: Dec 7 Jaimie K. Level 2 rear-fender screw size ask, commenter says Aventon sells a specific screw bag -> log-only signal; ~Nov 30 hitch rack for two Abound LR with child seats -> car rack, not an accessory gap); Aventure Owners ~12 feed posts back to ~Nov 25 (well below the 60-post target; slow week, no relevant feed posts); searches basket ~6, visor ~7 (helmet/unrelated), glare 3 (unrelated), mount ~5, rack ~6, fender ~4, cup holder ~6, clip 3, clamp 3; dated hits all pre-window (Jeff Crocker A2 fender vibration Oct 9 2026 post 1668911741258249, commenters blame brake rotor; Alex Lynch basket liner Sep 1 2026; Scott Finchum 3D-printed rack fillers + drink holder Jun 27 2026; Dawn Lawrence battery cover with phone pocket Sep 3 2026; cup holder asks 2023-2024) -> 0 new in-window search hits; Troubleshooters keyword pass 8 terms (clamp, clip, mount, cover, broken plastic, cracked, snapped, replacement part), ~5-8 results each, mostly undated; dated checks all old (Peter Sherratt battery-top charge-port cover idea Jan 13 2023; Tiff Chang cracked LCD mount Jan 11 2024; Helen Bemis City 5 protector Jul 27 2026 already logged) -> 0 confirmed in-window hits; no UI Remote clamp break (no new evidence for opp-55f52c35). No in-window display cover/visor/glare, phone mount, charge-port cap, basket securing, cup holder, rack adapter or fender-rattle demand in any group. Engagement counts not captured except 2 shares on the Level 2 post. No permalinks captured (group URLs). Weekday signals 2026-12-07: 1 sig-fb-2026-12-07-* row replaces the 7 carried sig-fb-2026-11-30 rows; the 3 sig-fb-2026-11-23 rad_display_cover rows are retained because the rad_display_cover card (opp-2aab8777) and config/score_overrides.yaml cite them.",
+  "themes": [
+    {
+      "label": "Aventon fender hardware/vibration (Aventon/Aventure-2 first-party; log-only WATCH)",
+      "tag": "Aventon",
+      "gist": "Aventon Bikes, Jaimie K., Dec 7 (in window): asks the screw size for a Level 2 rear fender; a commenter says Aventon sells a specific screw bag. Hardware/OEM-parts ask on a non-Aventure model, log-only (2 shares seen; no permalink). Context only: Aventure Owners 'fender' search again surfaced Jeff Crocker's A2 fender vibration post (Oct 9 2026, post 1668911741258249; pre-window, already logged as sig-fb-2026-11-30-aventure2-fender-vibration-crocker); commenters blame the brake rotor rather than the fender. Keeps the Aventure fender-rattle config-only WATCH alive (Grant personally felt A2 fender rattle) but adds no new rattle/vibration demand. Weak, not flagged.",
+      "url": "https://www.facebook.com/groups/860508022428626",
+      "relevance": "watch",
+      "signal_ids": [
+        "sig-fb-2026-12-07-aventon-level2-rear-fender-screw-jaimiek"
+      ]
+    },
+    {
+      "label": "monthly_watch eBikes All Brands: no transferable-generic accessory gaps",
+      "tag": "transferable-generic",
+      "gist": "Monthly pass (first Monday, DUE and run): ~10 posts Nov 25-Dec 1 (riding stories, admin/promo posts, a Black Friday throttle harness sale). No transferable-generic accessory gap or buy ask; nothing to log as a signal. Tags monthly_watch / transferable-generic.",
+      "url": "https://www.facebook.com/groups/ebikesallbrandsgroup",
+      "relevance": "log_only",
+      "signal_ids": []
+    }
+  ]
+}

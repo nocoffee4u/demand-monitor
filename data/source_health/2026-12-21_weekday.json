@@ -1,0 +1,227 @@
+{
+  "ts": "2026-12-21T09:00:00-07:00",
+  "run_id": "weekday-2026-12-21",
+  "alert_user": false,
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "detail": "products.json HTTP 200 US (all + accessories + spare-parts = 145 unique handles; 0 new / 0 gone vs 12-18) + CA radpowerbikes.ca 200 (139, unchanged), read ~08:55 MST; LFMB product .js 200 (available=true; byte-identical to 12-18). Bot-check: no Cloudflare interstitial — browser-UA curl got HTTP 200 on every Rad US/CA JSON, /pages/support and Aventon. 1 US product flip vs 12-18: Rad Battery Charger (MY2025) $65 IN→OOS (spare part; no card relevance); 1 variant flip (same charger); 0 US / 0 CA price changes (CA merged catalog byte-identical to 12-18). US OOS 8 (7 on 12-18; 7 accessories + RadWagon bike); 11-03 wave 29/31 restocked. Large FMB still IN $119 (day 18; Boss 11-30 oem_gap 0 override persists, OOS run-days 0); Small FMB IN $89 (day 29). CA OOS 46.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "ebr_forum",
+      "status": "OK",
+      "detail": "Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) OK. Rad 0 new vs 12-18 (newest still 2026-07-30); Accessories 0 new threads, 0 new bumps (newest activity still the non-Rad QR-skewer bump 2026-12-12 19:59Z). 7 keyword searches OK, 0 new thread ids, glare=0. Weekly EBR 12-21 (6da396a) NOTHING_NEW. | Weekly EBR dig 2026-12-21: Rad board RSS forums.electricbikereview.com/forum/rad-power-bikes/index.rss HTTP 200 (50 items), newest still 2026-07-30 (UL pack thread; liability only); identical to 12-14 and 12-18. Accessories RSS HTTP 200 (50): identical to 12-14/12-18, newest still 2026-12-12 'buying new QR skewer - any brand recommendations?' (thread 59531; non-Rad; not Path A). Baseline threads 59274, 58473, 56621, 13196, 57670, 59531 HTTP 200, post bodies unchanged vs 12-14. NOTHING_NEW vs 2026-12-14_ebr. Carried rows are from weekday-2026-12-18 until today's weekday hunt writes its own.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting",
+      "ts": "2026-12-21T09:00:00-07:00"
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "detail": "electricbikereport.com/feed: browser-UA curl HTTP 200, 100 items. 3 items new vs the 12-18 feed: TWR Ep 114 (2026-12-20 17:57Z), Best Electric Bikes for Kids and Teens (2026-12-18 23:50Z), TWR Ep 113 (2026-12-13; re-surfaced) — weekly EBR 12-21 checked bodies: 0 Rad mentions. 0 Rad Path A articles. | Weekly 2026-12-21: electricbikereport.com homepage HTTP 200 (no challenge; Rad mentions are review-menu links only); /feed HTTP 200, 100 items; new since 12-18: TWR Ep 114 (2026-12-20) and Best Electric Bikes for Kids and Teens (2026-12-18), plus TWR Ep 113 (2026-12-13) since weekly 12-14; 0 Rad mentions in article bodies, 0 Rad accessory gap articles.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting",
+      "ts": "2026-12-21T09:00:00-07:00"
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "detail": "OK (7th straight OK day) after round-2/3 retries. Box curl (browser UA + cookie jar, no proxy/stealth): round 1 ~08:56–09:03 MST read 1/9 SERPs (basket liner, attempt 2); the rest were 503 bot-pages / small 200 bot pages. Round 2 (same curl/UA/cookie jar) ~09:03–09:17 MST read 1/8 remaining SERPs (cup holder, attempt 2). Round 3 (same curl, longer backoff) ~09:17–09:21 MST read the remaining 7 SERPs on the first attempt → 9/9 SERPs readable; 3/3 DPs read in round 3. Organizer 48 results / 7 Rad-named (5 soft Rad-fit liners, RadRunner front rack, bottle-cage bracket), 0 rigid inserts; liner 5 Rad-named; display cover 5 Rad/Aventon-named (all previously seen; RadRover 6 Plus bike cover $46.99 back on; no Rad display cover/visor); UI-remote-mount 12 / 4 Rad-named (RadRunner 2 phone holder B0HDZCYK6Y $29.99 rotated back on; none a UI remote clamp); passenger 42 / 2; accessories 48 / 21 (rank churn; 2 first-seen: B0GYD8XP3X Rad-fit headlight $25.49, B0H2XH8M8G Rad clutch brake levers $26.21 — neither Path A); cup holder, cargo net 0 named; Aventure basket 0 Aventon-named. 2 first-seen Rad-named ASINs, neither Path A. 1–3★ blocked streak 0.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "OK",
+      "detail": "curl DP HTTP 200 with real product markup on all 3 in round 3 (first attempt; rounds 1–2 robot pages): B0FNL2Q87Q Line and Ride liner still 'Currently unavailable' / 'No featured offers available' (16th day), $39.99 shown, 3.8★ (8) unchanged; B0FLTJHDXG Retrospec In Stock $119.99 still 3.4★ (7) — no new low-star since 11-05 (11-05 1★ cause still NEEDS DATA); B0HHS1YVDK base plate In Stock $29.99, no ratings. Critical-reviews page: generic Amazon page, 0 review markup. 1–3★ BLOCKED streak 0.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "detail": "openapi.etsy.com v3 listings/active keyword search HTTP 200 on all 21 query groups (34th OK day after the 11-03 outage; 0 failed queries; 0 retries). Changes vs 12-18: generic 'basket organizer insert' 1675→1750 (non-Rad churn); generic 'ebike display visor' 3→2 (non-Rad Lectric XP4 visor gone). All other counts unchanged (generic ebike cup holder 13, display cover 6, rad power bikes basket 16, rad ui remote 1, remote cover 3, remote mount 0, display mount 2, rad basket organizer 1, rad power visor 0, ebike basket organizer 5); 0 first-seen Rad listings. Competition-only.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "makerworld",
+      "status": "BLOCKED",
+      "detail": "HTTP 403 on 13/13 searches (day 52 after 10-09 re-block). Competition counts carried from teardowns (MW 632673 RAD PAS Controller Mount, Cults3D 3138405 UI display mount); no Rad left-pad visor STL known; rad_display_cover MW density NEEDS DATA. Non-blocking (no decision waits on it).",
+      "last_ok": null,
+      "consecutive_failures": 52,
+      "owner": "forecasting"
+    },
+    {
+      "name": "x",
+      "status": "SKIPPED",
+      "detail": "OFF by Boss rule — not fetched.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "detail": "youtube_scan.py 7/7 searches OK; 31 signals (7 new / 7 gone video ids vs 12-18; 1 dropped irrelevant). 0 videos posted since the 12-18 run — new ids are rotated-in older uploads (Radster Road review 2024-05, Rad Rover display troubleshoot 2022, YUExpress customized display listing 2026-07, FFH TV 3D-print display cover short 2021, Radrunner accessories review 2022, Posiko phone mount 2023, battery-not-charging video 2024). commentThreads OK on 29/31 (2 commentsDisabled). 10 top-level comments since 09-01 (13 on 12-18; 3 left with a rotated-out video); 0 newly visible; 0 dated since the 12-18 run. 0 WTB/DIY Path A. 4 clamp searches: 0 relevant.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "facebook_manual",
+      "status": "OK",
+      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE, next 2027-01-04); OK. Weekly 2026-12-21 read (weekly-fb-2026-12-21), Grant personal Meta, read-only, no checkpoint; all 5 weekly Joined; 4 OK + Aventure Owners PARTIAL (~35/60 posts due to low feed volume, Dec 14-21 window covered). Near NOTHING_NEW, flag=false: 0 clear flag-class hits on Rad launch three or PROTOTYPE-grade candidates. Log-only/WATCH: Aventure ~Dec 15-17 handlebar/phone-mount cockpit chatter (Bob Shuster 5r/14c; Perry Brake/Lu RWin A3 bar space 2r/8c — Aventon later candidate); Aventure 3D-print competitor context (Albert Santiago ~Dec 12 TPU mud flap 15r/13c; undated search Eric Stach head-tube phone holder 44r/18c, Louie Monge Etsy screen clips 10r/6c, John Ludke screen cover ask 2r/8c); Aventon Bikes ~Dec 13-14 Abound kickstand patio pad ask (Noam Osband ~5c, transferable-generic). Troubleshooters 8-term Most recent search: 0 in-window hits, no new UI remote/display clamp breaks. Weekday signals now carry 5 sig-fb-2026-12-21-* rows (replacing the 8 sig-fb-2026-12-14-* carry rows; the 3 sig-fb-2026-11-23 rad_display_cover rows kept as rad_display_cover card evidence). alert_user false.",
+      "last_ok": "2026-12-21T17:10:00Z",
+      "consecutive_failures": 0,
+      "owner": "manual"
+    },
+    {
+      "name": "reddit",
+      "status": "SKIPPED",
+      "detail": "Retired — no Reddit API; do not scrape (Reddit results excluded from WebSearch)",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "context_dev",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — paid Context.dev abandoned 2026-09-22. All context_* SKIPPED. NEVER DOWN, never alert.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_rad_oem",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — free OEM products.json used instead. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_amazon",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — free Amazon WebFetch used under amazon instead. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "context_ebr",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned - weekly 2026-11-09: mon_d85e4369 paused since 2026-09-22 (not called). Free EBR RSS used under ebr_forum. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context",
+      "ts": "2026-11-02T09:05:00-07:00"
+    },
+    {
+      "name": "context_ebr_report",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned - weekly 2026-11-09: mon_d44aec3d paused since 2026-09-22 (not called). Free Report feed used under electric_bike_report. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context",
+      "ts": "2026-11-02T09:05:00-07:00"
+    },
+    {
+      "name": "amazon_reviews_rad",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned (Context-backed alias). Free Amazon attempt recorded under amazon. NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "amazon_reviews_aventon",
+      "status": "SKIPPED",
+      "detail": "context_paid_abandoned — NEVER NOTHING_NEW.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "context"
+    },
+    {
+      "name": "google_reviews",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "google_reviews_rad",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "google_reviews_aventon",
+      "status": "SKIPPED",
+      "detail": "user_skipped — not attempting Google reviews scrape this run.",
+      "last_ok": null,
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "oem_help_rad",
+      "status": "OK",
+      "detail": "https://www.radpowerbikes.com/pages/support HTTP 200 ~08:55 MST with the browser UA (no Cloudflare interstitial). Visible text unchanged vs 12-18; Holiday Returns 11/15–12/31 unchanged. UI Remote/Display spares still not sold standalone (catalog).",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "oem_help_aventon",
+      "status": "PARTIAL",
+      "detail": "Official Zendesk Help Center API only (Boss-approved switch 2026-10-16; HTML home page not attempted). Day 3 PARTIAL, further recovered but not back to baseline: en-us articles.json sort_by=updated_at HTTP 200, count 610 (7 pages read) vs 682 on 12-16 (242 on 12-18, 0 on 12-17); categories 3, sections 89 (68 on 12-18). All articles have updated_at on 2026-12-17/18 (bulk touch), so real edits cannot be separated. articles/search.json?query=basket = 17 (8 on 12-18; 16 on 12-16; cf-cache-status HIT); the Abound rear-rack basket install articles are back. Secondary source; no decision waits on it. Re-check next run.",
+      "last_ok": "2026-12-16T09:00:00-07:00",
+      "consecutive_failures": 3,
+      "owner": "forecasting"
+    },
+    {
+      "name": "rad_yotpo",
+      "status": "STALE",
+      "detail": "Store-wide POST filter.json OK (total 67,899 unchanged; newest still 2026-04-15 id 830222856; per-star 1/2/3 newest 2025-12-06/2025-12-02/2025-12-04). Accessory widget re-pull (per-star + normal paging until empty) merged by id: 8,537 unique reviews, 0 new/gone vs 12-18, newest 2025-12-03. STALE day 59 until a store-wide review newer than 2026-04-15 appears (Boss rule 2026-09-28).",
+      "last_ok": "2026-09-28T09:20:00-07:00",
+      "consecutive_failures": 59,
+      "owner": "forecasting"
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "detail": "products.json pages 1+2 = 419 products (0 new / 0 gone vs 12-18), browser-UA curl 200 (no Cloudflare). 0 price changes. 19 variant stock flips, none Path A: IN→OOS Pace 5 REC fork $98.99, Level 3 Magura brake pad $18.99, Sinch headset $10.99, Abound spoke & nipple set $6.99; OOS→IN Ride Essentials Bundle $122.97 L+R, 7 Level 3 bike variants $1,899, Pace rear fender stays, ABUS HUD-Y, ABUS U-Lock, 7/8 chain, Foldable Lock, Handlebar Grip Mirror. Still no Aventure 2 front basket SKU and no Aventure fender-rattle/damper part listed.",
+      "last_ok": "2026-12-21T09:00:00-07:00",
+      "consecutive_failures": 0,
+      "owner": "forecasting"
+    },
+    {
+      "name": "printables",
+      "status": "BLOCKED",
+      "detail": "HTTP 403 on search (day 60); web-search fill-in 2026-12-21 shows only known items (Radrover 6+ Display Covers and UI Bracket 995999 $7 STL; Cults3D UI display mount; Zooz display bracket (not Rad); Rad RFID card holder 937790; Simple3D Rad phone holder 70058). No new Rad left-pad visor or UI Remote clamp. Non-blocking.",
+      "last_ok": null,
+      "consecutive_failures": 60,
+      "owner": "forecasting"
+    },
+    {
+      "name": "ebay",
+      "status": "BLOCKED",
+      "detail": "Sold search HTTP 403 (day 60); 2026-12-21 web-search fill-in: same HODSON MADE Rad LCD Display Upgrade cover 335373024998 $21.95 (ended by seller 'Mon, Oct 27', year not shown; '35 sold'); otherwise Rad display units (LED/LCD meters, EggRider V2). No dated sold data for a left-pad visor. Non-blocking.",
+      "last_ok": null,
+      "consecutive_failures": 60,
+      "owner": "forecasting"
+    }
+  ]
+}

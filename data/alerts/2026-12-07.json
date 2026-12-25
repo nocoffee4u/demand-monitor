@@ -1,0 +1,67 @@
+{
+  "ts": "2026-12-07T09:00:00-07:00",
+  "run_id": "weekday-2026-12-07",
+  "alert_user": false,
+  "reason": "no_alert_rule_met_quiet_day",
+  "summary": "No alert. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). No important source went dark or recovered (all statuses unchanged vs 12-04; rad_oem stayed OK — the browser-UA Cloudflare 403 seen 12-04 did not recur). Rad US restocked 30 items (US OOS 36→6) — passenger/load-path/spare items, no card re-score. rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask, so no re-raise. Competition-only first-seens: Etsy ABS Small FMB floor plate $21.49; free Thingiverse Rad LCD hauling cover (2025-02-10); Amazon Rad Mini 4 saddle.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA curl 200 on all Rad URLs ~08:56 MST (no Cloudflare interstitial; 12-04 episode cleared); 30 US flips all OOS->IN (big restock, US OOS 36->6, 11-03 wave 29/31 restocked); 0 price changes",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 408 products (6 new spare/warranty parts), 13 flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "curl 9/9 SERPs (0 retries) + 3/3 DPs 200 (5th OK day); 1 first-seen named ASIN (Rad Mini 4 saddle), competition only",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK; 8 transient retries all succeeded (day 24)",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "1 new item (TWR Ep 112), no Rad",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-11-30 (7 sig-fb-2026-11-30 + 3 retained sig-fb-2026-11-23 rad_display_cover rows); no weekly FB run landed 12-05..12-07",
+  "lfmb_restock_days_in": 8,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-07 (browser UA 200); prior episodes 11-25, 12-01, 12-04 — all handled with plain curl UA, never BLOCKED",
+  "boss_message": "FYI, weekday-2026-12-07: quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, no longer listed as pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user false. (1) Rad catalog: Cloudflare interstitial gone — the normal browser-UA curl got HTTP 200 on every Rad US/CA/support/LFMB .js and Aventon URL ~08:56 MST (rad_oem OK; plain-UA fallback not needed). Big US restock over the weekend: 30 OOS→IN flips, 0 IN→OOS — incl. Front Rack $59, RadRunner Passenger Package (RR2/Plus/RR1) $109, Passenger Bars $79, RadWagon Caboose $199, Pet Basket Carrier, saddles, ABUS locks, tire inflator, MY2025 charger, fenders, tires/tubes, RadWagon bike $1,799. 11-03 wave now 29/31 restocked (only RadRunner Caboose + K-Rad tire still OOS); US OOS 36→6 (RadRover rear rack $99 still OOS); CA unchanged (46 OOS). 0 US / 0 CA price changes. Passenger/load-path items never launch → no re-score. LFMB IN $119 day 8; SFMB IN day 19; rack-mount Small Basket IN day 16. (2) Amazon OK 5th day (curl 9/9 SERPs first attempt + 3/3 DPs; 1–3★ streak 0); 1 first-seen Rad-named ASIN B0HFR3RWDH Rad Mini 4 saddle $37.95 (competition only). Line and Ride Rad liner still unavailable (day 6); organizer SERP still 0 rigid inserts. (3) Competition-only first-seens, no re-score: Etsy 4311393472 'ABS Plastic Basket Floor (only) for RAD Power Bikes Small Front Basket' $21.49 (3D printed, 25 favorites; a floor plate = load path) rotated into the 'rad power bikes basket' search (14→16); and via the Printables web-search fill-in a free Thingiverse STL thing:6944930 (archigraphica, 2025-02-10) — a clip-on Rad SW900 LCD cover 'when hauling the bikes', zip-tie optional. It is maker DIY, not a buyer ask, and not a sealed tether/lock-on product, so per your re-raise rule the display-cover hold stands. (4) Aventon 408 products (6 new spare/warranty parts, 0 gone), 0 price changes, 13 flips none Path A (Tie Down Strap still OOS); help via Zendesk API OK ('Aventure M Battery Lock Install' new; E146 + Fast Charger re-edits; not basket/fender). (5) Etsy OK day 24 (21/21; 8 transient retries all succeeded; phone mount 1→0 = generic listing removed). EBR forum 0 new (1 non-Rad bump); Electric Bike Report OK (1 new: TWR Ep 112, no Rad). YouTube 0 newly posted (7 in / 6 out rank churn; 0 comments dated since 12-04; 4 clamp searches 0 relevant). Yotpo STALE day 49; MakerWorld BLOCKED day 42; Printables/eBay BLOCKED day 50 (non-blocking). FB carry unchanged (7 sig-fb-2026-11-30 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical; no weekly FB run landed 12-05..12-07). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "Not urgent — weekday hunt 2026-12-07 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-07.jsonl + .csv (+ youtube_2026-12-07.jsonl); data/source_health/2026-12-07_weekday.csv + .json; data/scored/heat_2026-12-07.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-07, OOS run-days 0); data/opportunities/2026-12-07.csv + .jsonl; data/teardowns/2026-12-07.csv; data/invent/invent_candidates_2026-12-07.csv; data/alerts/2026-12-07.json. Changes vs 12-04: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — alerts file now has pending_boss_decisions [] and a resolved_boss_decisions entry). Signals: 56 rows = 15 hunt + 10 carried FB rows (7 sig-fb-2026-11-30-* + 3 sig-fb-2026-11-23 display-cover rows, byte-identical) + 31 YouTube (30→31). All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health: all statuses unchanged vs 12-04 (27 sources); makerworld BLOCKED 41→42; rad_yotpo STALE 48→49; printables/ebay BLOCKED 49→50; everything else OK/SKIPPED as before; facebook_manual PARTIAL carried from weekly FB 11-30. rad_oem/aventon_oem/oem_help_rad read on the normal browser UA today (no Cloudflare 403). Rad US: 30 flips all OOS→IN (US OOS 36→6; 11-03 wave 29/31 restocked), 0 US/CA price changes. Amazon: 1 first-seen named ASIN (B0HFR3RWDH), competition only. Etsy: first-seen 4311393472 ABS Small FMB floor plate (competition, organizer/LFMB notes).",
+  "user_alert_draft": "",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}

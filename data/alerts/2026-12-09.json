@@ -1,0 +1,74 @@
+{
+  "ts": "2026-12-09T09:00:00-07:00",
+  "run_id": "weekday-2026-12-09",
+  "alert_user": false,
+  "reason": "no_alert_rule_met_quiet_day",
+  "summary": "No alert. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). No important source went dark or recovered (status-wise): every important source holds its 12-08 status. The 12-08 browser-UA Cloudflare 403 on Rad/Aventon/Electric Bike Report cleared (browser UA 200 today; statuses were OK throughout). Amazon stayed OK, but 6/9 SERPs returned HTTP 503 on round 1 and were read on a round-2 retry (9/9 readable; 1–3★ streak 0). Rad US 0 flips, 0 price changes. rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask → no re-raise. Long-standing states (Yotpo STALE d51, MakerWorld BLOCKED d44, Printables/eBay BLOCKED d52) already reported.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA and plain curl UA 200 on all Rad URLs ~08:56 MST (12-08 Cloudflare interstitial cleared); 0 US flips, 0 price changes",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 411 products (3 new spare parts), 4 OOS->IN flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "round-1 curl 503 on 6/9 SERPs; round-2 retry 200 on all 6 -> 9/9 readable + 3/3 DPs 200 (7th OK day); 0 first-seen named ASINs",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK; 3 transient retries all succeeded (day 26)",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser UA 200 (12-08 challenge cleared), 100 items, 0 new",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "7/7 searches, 31/31 commentThreads; 0 newly posted",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_serp_503_round1": 6,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-07 (1 sig-fb-2026-12-07 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 12-07 commit 68d049e)",
+  "lfmb_restock_days_in": 10,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-09 (browser UA 200); last episode 12-08 (4th after 11-25, 12-01, 12-04) — always handled with plain curl UA, data complete, never BLOCKED; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-09: quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user false. (1) The 12-08 Cloudflare interstitial cleared: browser-UA curl got 200 on Rad US/CA/support/LFMB .js, Aventon and the Electric Bike Report feed (plain UA also 200). Rad: 0 US flips, 0 US/CA price changes; US OOS 6 unchanged (RadRover rear rack $99 still OOS); 11-03 wave 29/31; LFMB IN $119 day 10; SFMB IN day 21; rack-mount Small Basket IN day 18; CA 46 OOS. (2) Amazon OK 7th day but wobbly: round-1 curl got HTTP 503 on 6/9 SERPs; a round-2 re-read with the same curl/UA ~09:05 MST got 200 on all 6 → 9/9 readable, 3/3 DPs 200 (with retries); 1–3★ streak 0; 0 first-seen named ASINs; Line and Ride Rad liner still unavailable (day 8). Watching — if the 503s persist past the retry round, Amazon goes PARTIAL. (3) Aventon 411 products (3 new small spare parts: taillight cover kit, display hardware pack, battery lock extension cable — none Path A), 0 price changes, 4 OOS→IN flips (fender stays, reflector, Thule child seat), none Path A; help via Zendesk API OK ('Aventure M Brake Pad & Rotor Install' new; brakes = never-launch). (4) Etsy OK day 26 (21/21; 3 transient retries all succeeded; ebike cup holder 13→14, the non-Rad Jetson cup holder active again). EBR forum 0 new (1 non-Rad bump); Electric Bike Report 0 new items → no display-cover re-raise; YouTube 0 newly posted (2 in / 2 out rank churn, both 2023 uploads; 0 comments dated since 12-08; 4 clamp searches 0 relevant). FB carry unchanged (weekly FB 12-07 set, byte-identical). Yotpo STALE day 51; MakerWorld BLOCKED day 44; Printables/eBay BLOCKED day 52 (fill-ins: known items only). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "priority: true — weekday hunt 2026-12-09 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-09.jsonl + .csv (+ youtube_2026-12-09.jsonl); data/source_health/2026-12-09_weekday.csv + .json; data/scored/heat_2026-12-09.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-09, OOS run-days 0); data/opportunities/2026-12-09.csv + .jsonl; data/teardowns/2026-12-09.csv; data/invent/invent_candidates_2026-12-09.csv; data/alerts/2026-12-09.json. Changes vs 12-08: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — pending_boss_decisions []). Signals: 50 rows = 15 hunt + 4 carried FB rows (1 sig-fb-2026-12-07 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical to 12-08) + 31 YouTube. All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health: all statuses unchanged vs 12-08 (27 sources); makerworld BLOCKED 43→44; rad_yotpo STALE 50→51; printables/ebay BLOCKED 51→52; facebook_manual PARTIAL carried from the weekly FB 12-07 patch; everything else OK/SKIPPED as before. No Cloudflare interstitial today (browser UA 200 on Rad/Aventon/EBR Report). Amazon OK but 6/9 SERPs needed a round-2 retry after HTTP 503. Rad US: 0 flips, 0 US/CA price changes. Aventon 411 (+3 spare parts). Amazon: 0 first-seen named ASINs.",
+  "user_alert_draft": "",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}

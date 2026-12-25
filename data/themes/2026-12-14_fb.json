@@ -1,0 +1,65 @@
+{
+  "id": "theme-fb-2026-12-14",
+  "ts": "2026-12-14T17:10:00Z",
+  "window": "weekly-fb-2026-12-14",
+  "sources_readable": [
+    "fb_1654952334789041",
+    "fb_629167654165317",
+    "fb_860508022428626",
+    "fb_333458264803610",
+    "fb_2677348212546303"
+  ],
+  "sources_failed": [],
+  "nothing_new": false,
+  "compared_to": "2026-12-07_fb",
+  "flag": false,
+  "alert_user": false,
+  "verdict": "NEAR_NOTHING_NEW",
+  "notes": "Verdict NEAR NOTHING_NEW: no in-window hit on any flag class (display cover / sun-glare visor / phone mount / charge-port cap / fender fit); flag=false; alert_user=false. Personal Meta as Grant, read-only; no login/2FA/captcha/checkpoint; no SoMo page touched; nothing posted/reacted/joined. All 5 weekly groups Joined; eBikes All Brands monthly NOT_DUE (next Mon 2027-01-04). Facebook hid post timestamps; dates are first-comment timestamps (close to, not equal to, post time). rpboc OK: ?sorting=CHRONOLOGICAL worked, ~75 top-level posts back to ~Nov 2 (covers Dec 7-14); in-window posts mostly batteries/controllers/error codes/throttles; outside window ~Dec 4-6: RR+ console rubber band replacement (Zachary H., repeat of 11-23 log), kickstand exploded/OOS (Ryan RL, repeat of 11-23 log; structural, not SKU), rear rack for Thule Yepp OOS (Tiffani J. P.). Upgrades OK: URL sort ignored, 'New posts' via sort control, ~40 posts back to ~Oct 13, only ~4 in window (reels/ad/seller), no accessory demand. Aventon Bikes OK: 'New posts' control, ~38 posts back to ~Dec 2, no relevant accessory demand. Aventure Owners PARTIAL (count): 'New posts' control, ~45 posts back to ~Nov 30 (target ~60; window covered); in-window ~Dec 11 Mark Anthony T. $7 phone arm-band powerbank holder (11 likes, 8 comments) and Brian P. C. rear-rack upgrade/Topeak link (2 likes, 1 comment) - weak; 8 searches run, results undated: recurring cup-holder asks (Jody C. 26c, Nathan M. 4c, Susan K.-B. 7c, Scott F. printed rack-box fillers 7c) and small-item basket asks (Alex L. 22c, Kevin M. 25-lb front basket 20c, Lu R., Handy M.); fender (Jeff C. A2 vibration 12c - previously logged Oct 9, Todd F. shorter fenders 11 likes), Daryl E. AA3 rear-rack light mount (6c) + front rack (9c), Dawn L. phone holder with cover (9c). Troubleshooters OK: keyword search 7 terms, ~5-6 results each, undated; New posts feed sparse (admin welcomes); nothing in window clearly accessory-related; Peter S. clip-on battery-top/charge-port cover ask (10 reactions, 38 comments; likely the Jan 13 2023 post logged last week) = supporting evidence for charge cap only, not a new hit; Helen Missy B. City 5 plastic protector broke $80+ (already logged, Jul 27, old); Jaye F. PAS cover plate off after drop (8c), Stacy C. RR6 front basket cable rub (12c), Livee L. Expand 5 shifter plastic broke; no display/remote clamp breaks. Off-back basket stays config-only WATCH. Weekday signals 2026-12-14: 8 sig-fb-2026-12-14-* rows replace the 1 carried sig-fb-2026-12-07 row; the 3 sig-fb-2026-11-23 rad_display_cover rows are retained (cited by the rad_display_cover card / config/score_overrides.yaml).",
+  "themes": [
+    {
+      "label": "Aventure cup holder / small-item basket asks (Aventon/Aventure-2 first-party; later candidate, log-only WATCH)",
+      "tag": "Aventon",
+      "gist": "Aventure Owners searches (undated, relevance-ranked) again surface recurring AA2 handlebar cup-holder asks (Jody C. 26 comments, Nathan M. 4, Susan K.-B. 7; Scott F. printed rack-box fillers 7) and small-item/basket-securing asks (Alex L. 'without them falling through' 22 comments; Kevin M. 25-lb front basket 20; Lu R. spare battery not secured; Handy M. quick-release rear basket). Repeat of 11-02/11-23 themes; no in-window post. Aventon/Aventure-2 first-party later candidate behind the Rad launch three. Not flagged.",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "relevance": "watch",
+      "signal_ids": [
+        "sig-fb-2026-12-14-aventure2-cup-holder-search-asks",
+        "sig-fb-2026-12-14-aventure2-small-item-basket-search-asks"
+      ]
+    },
+    {
+      "label": "Aventure in-window weak posts: phone arm-band powerbank holder + rear-rack upgrade (Aventon/Aventure-2 first-party; log-only)",
+      "tag": "Aventon",
+      "gist": "~Dec 11 (first-comment dates): Mark Anthony T. shares a $7 phone arm-band holder used to carry a powerbank on an Aventure 3 step-thru (11 likes, 8 comments; DIY show-and-tell, not a buy ask, not a phone-mount flag hit); Brian P. C. calls a rear rack 'the upgrade that keeps coming up in this group' and links the Topeak Uni Super Tourist Fat rack (2 likes, 1 comment; existing product). Weak, log-only.",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "relevance": "log_only",
+      "signal_ids": [
+        "sig-fb-2026-12-14-aventure3-phone-armband-powerbank-holder-markanthonyt",
+        "sig-fb-2026-12-14-aventure-rear-rack-upgrade-topeak-brianpc"
+      ]
+    },
+    {
+      "label": "Troubleshooters undated: charge-port clip cover + City 5 protector (Rad-specific; supporting only, not new hits)",
+      "tag": "Rad-specific",
+      "gist": "Search results (undated): Peter S. asks for a clip-on plastic cover over the battery top so the key stops going into the charge port (10 reactions, 38 comments) - likely the old post dated Jan 13 2023 last week; supporting evidence for the charge-port cap card only, not an in-window hit. Helen Missy B. City 5 'plastic protector broke', shop quoted $80+ - already logged (sig-fb-2026-11-23-rad-city5-display-plastic-protector-broke-bemis, Jul 27, old); no new row. Other undated: Jaye F. PAS cover plate off after drop, Stacy C. RR6 front basket cable rub, Livee L. Expand 5 shifter plastic broke. No display/remote clamp breaks.",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "relevance": "log_only",
+      "signal_ids": [
+        "sig-fb-2026-12-14-rad-battery-top-charge-port-clip-cover-peters"
+      ]
+    },
+    {
+      "label": "rpboc outside window (~Dec 4-6): OEM parts/stock gaps (Rad-specific; log-only)",
+      "tag": "Rad-specific",
+      "gist": "RadRunner Plus console rubber retaining band replacement (Zachary H., 4 comments) and RadRunner Max/RadWagon 5 kickstand exploded + Rad OOS (Ryan RL, 9 comments; structural, not a SKU) - both repeats of posts logged 2026-11-23, so the first-comment dates likely understate age; rear rack for a Thule Yepp seat out of stock for a long time (Tiffani J. P., 1 like; child seat = never-launch). Rad OEM parts scarcity context only.",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "relevance": "log_only",
+      "signal_ids": [
+        "sig-fb-2026-12-14-radrunner-plus-console-retaining-band-herman",
+        "sig-fb-2026-12-14-rad-kickstand-exploded-oos-ryanrl",
+        "sig-fb-2026-12-14-rad-rear-rack-thule-yepp-oos-tiffanijp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ts": "2026-12-03T09:00:00-07:00",
+  "run_id": "weekday-2026-12-03",
+  "alert_user": false,
+  "reason": "no_alert_rule_met_quiet_day",
+  "summary": "No alert. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). No important source went dark or recovered (all statuses unchanged vs 12-02). rad_display_cover hold-vs-KEEP_HUNTING Boss decision still pending (default hold WATCH applied) — not re-alerted.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA curl 200 on all Rad URLs ~09:00 MST (2nd clean day); 1 US flip (Water Bottle OOS->IN)",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser-UA curl 200; 402 products, 4 flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "curl 9/9 SERPs (1 retry) + 3/3 DPs 200 (3rd OK day)",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK; 8 transient retries recovered (day 22)",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-11-30 (7 sig-fb-2026-11-30 + 3 retained sig-fb-2026-11-23 rad_display_cover rows)",
+  "lfmb_restock_days_in": 6,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [
+    {
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover",
+      "asked": "2026-12-01",
+      "question": "hold WATCH (recommended) or KEEP_HUNTING",
+      "default_applied": "hold WATCH",
+      "re_alerted": false
+    }
+  ],
+  "rad_oem_cloudflare_tripwire": "clear (no interstitial 12-03)",
+  "boss_message": "FYI, weekday-2026-12-03: quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user false. STILL OPEN from 12-01 (day 3): rad_display_cover (opp-2aab8777) hold WATCH vs KEEP_HUNTING — nothing landed on bot/signal-hunt or config/score_overrides.yaml, so the default (hold WATCH) stays applied; no new buyer evidence today. (1) Rad catalog clean 2nd day (browser-UA curl HTTP 200 on every Rad US/CA/support/Aventon URL ~09:00 MST, no interstitial) → rad_oem OK. 1 US flip: Water Bottle $13 OOS→IN (a bottle, not the $20 holder; no card relevance). 0 US price changes (post-Black Friday list prices held); 1 CA price change GUB PRO-3 C$27→C$30 (record only). Banner 'Order by 12/13 for Holiday Delivery' + Holiday Returns Nov 15–Dec 31. LFMB IN $119 day 6; SFMB IN day 17; rack-mount Small Basket IN day 14; all RadRunner passenger SKUs OOS; wave 26/31; US OOS 37 (38→37); CA 46. (2) Amazon OK 3rd day (curl 9/9 SERPs, liner SERP needed 1 retry, + 3/3 DPs; 1–3★ streak 0, no tripwire). 0 first-seen Rad-named ASINs (first-seen history now checked only against our own rad-hunt run folders). Line and Ride Rad liner still Currently unavailable (day 4); organizer SERP still 0 rigid inserts. (3) Aventon 402 products (0 new/gone), 0 price changes, 4 flips none Path A (Pace/Level fender stays + reflector OOS, Level 4 ADV Camo back); help via Zendesk API OK, 0 updated. (4) Etsy OK day 22 (21/21 groups; 8 transient TLS retries all recovered; only generic insert churn 1663→1658). EBR forum 0 new; Electric Bike Report OK (feed byte-identical, 0 new). YouTube 0 newly posted (5 in / 4 out rank churn; 1 new comment = battery-fuse question, not Path A; 4 clamp searches 0 relevant). Yotpo STALE day 47; MakerWorld BLOCKED day 40; Printables/eBay BLOCKED day 48 (fill-in: nothing new for Rad; generic non-Rad 'Wired E-Bike Display Cover' 978063 first noted). FB carry unchanged (7 sig-fb-2026-11-30 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "Not urgent — weekday hunt 2026-12-03 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-03.jsonl + .csv (+ youtube_2026-12-03.jsonl); data/source_health/2026-12-03_weekday.csv + .json; data/scored/heat_2026-12-03.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-03, OOS run-days 0); data/opportunities/2026-12-03.csv + .jsonl; data/teardowns/2026-12-03.csv; data/invent/invent_candidates_2026-12-03.csv; data/alerts/2026-12-03.json. Changes vs 12-02: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision still pending, default hold). Signals: 57 rows = 15 hunt + 10 carried FB rows (7 sig-fb-2026-11-30-* + 3 sig-fb-2026-11-23 display-cover rows, byte-identical) + 32 YouTube (31→32). All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health: all statuses unchanged vs 12-02 (27 sources); makerworld BLOCKED 39→40; rad_yotpo STALE 46→47; printables/ebay BLOCKED 47→48; everything else OK/SKIPPED as before; facebook_manual PARTIAL carried from weekly FB 11-30. Rad US: 1 flip (Water Bottle $13 OOS→IN), 0 US price changes, 1 CA (GUB PRO-3 C$30), US OOS 37.",
+  "user_alert_draft": ""
+}

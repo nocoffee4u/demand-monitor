@@ -1,0 +1,87 @@
+{
+  "ts": "2026-12-07T17:15:00Z",
+  "run_id": "weekly-fb-2026-12-07",
+  "alert_user": false,
+  "alert_reason": "",
+  "compared_to": "2026-11-30_fb",
+  "sources": [
+    {
+      "name": "fb_1654952334789041",
+      "status": "PARTIAL",
+      "detail": "Joined; ?sorting_setting=CHRONOLOGICAL ignored (feed ordered by activity). ~15 top-level posts loaded reaching back to Sept; only 1 in-window (Nov 30-Dec 7) post: RadRover 6+ error code help (Dec 6, electrical, log-only). 0 accessory hits. No post URLs captured.",
+      "group_name": "Rad Power Bikes Owners Community",
+      "group_id": "1654952334789041",
+      "cadence": "weekly",
+      "legacy_key": "facebook_rpboc",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "posts_loaded": 15,
+      "search_hits": null
+    },
+    {
+      "name": "fb_629167654165317",
+      "status": "PARTIAL",
+      "detail": "Joined; ~8 top-level posts loaded, newest Nov 15; nothing in window. 0 accessory hits.",
+      "group_name": "Rad Power Bike Upgrades",
+      "group_id": "629167654165317",
+      "cadence": "weekly",
+      "legacy_key": "facebook_upgrades",
+      "url": "https://www.facebook.com/groups/629167654165317",
+      "posts_loaded": 8,
+      "search_hits": null
+    },
+    {
+      "name": "fb_860508022428626",
+      "status": "PARTIAL",
+      "detail": "Joined; ~12 top-level posts back to ~Nov 28, roughly chronological. In-window: Dec 7 Jaimie K. Level 2 rear-fender screw size ask (commenter: Aventon sells a specific screw bag; 2 shares seen) - hardware, log-only signal; ~Nov 30 hitch rack for two Abound LR with child seats - car rack, not an accessory gap. No post URLs captured.",
+      "group_name": "Aventon Bikes",
+      "group_id": "860508022428626",
+      "cadence": "weekly",
+      "legacy_key": "facebook_aventon",
+      "url": "https://www.facebook.com/groups/860508022428626",
+      "posts_loaded": 12,
+      "search_hits": null
+    },
+    {
+      "name": "fb_333458264803610",
+      "status": "PARTIAL",
+      "detail": "Joined; ~12 feed posts back to ~Nov 25 (well below the ~60-post target; slow week, no relevant feed posts). 9 searches: basket ~6, visor ~7 (helmet/unrelated), glare 3 (unrelated), mount ~5, rack ~6, fender ~4, cup holder ~6, clip 3, clamp 3. Dated hits all pre-window: Jeff Crocker A2 fender vibration Oct 9 2026 (post 1668911741258249; commenters blame brake rotor), Alex Lynch basket liner Sep 1 2026, Scott Finchum 3D-printed rack fillers + drink holder Jun 27 2026, Dawn Lawrence battery cover with phone pocket Sep 3 2026, cup holder asks 2023-2024. 0 new in-window search hits.",
+      "group_name": "Aventon Aventure Owners",
+      "group_id": "333458264803610",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "posts_loaded": 12,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_2677348212546303",
+      "status": "PARTIAL",
+      "detail": "Joined; keyword pass 8 terms (clamp, clip, mount, cover, broken plastic, cracked, snapped, replacement part), ~5-8 results each, mostly undated. Dated checks all old: Peter Sherratt battery-top charge-port cover idea (Jan 13 2023), Tiff Chang cracked LCD mount (Jan 11 2024), Helen Bemis City 5 protector (Jul 27 2026, already logged). 0 confirmed in-window hits. No UI Remote clamp break (no new evidence for opp-55f52c35).",
+      "group_name": "Rad Power Bike Troubleshooters",
+      "group_id": "2677348212546303",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "posts_loaded": null,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_746195242754268",
+      "status": "PARTIAL",
+      "detail": "monthly_watch run (first Monday 2026-12-07, DUE and run); Joined; ~10 posts Nov 25-Dec 1 (riding stories, admin/promo, Black Friday throttle harness sale); no transferable-generic accessory gaps. Next due Mon 2027-01-04.",
+      "group_name": "eBikes All Brands Group",
+      "group_id": "746195242754268",
+      "cadence": "monthly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/ebikesallbrandsgroup",
+      "posts_loaded": 10,
+      "search_hits": null
+    },
+    {
+      "name": "facebook_groups",
+      "status": "PARTIAL",
+      "detail": "6/6 read and Joined (5 weekly + 1 monthly due and run); all PARTIAL (chronological sort ignored/rough, small loaded samples, relevance-ranked mostly undated search, no permalinks); 1 in-window log-only signal (Aventon Level 2 fender screw); near NOTHING_NEW, no flag; no AUTH/checkpoint; alert_user=false",
+      "cadence": "weekly"
+    }
+  ]
+}

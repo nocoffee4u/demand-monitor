@@ -1,0 +1,61 @@
+{
+  "ts": "2026-12-04T09:00:00-07:00",
+  "run_id": "weekday-2026-12-04",
+  "alert_user": false,
+  "reason": "no_alert_rule_met_quiet_day",
+  "summary": "No alert. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). No important source went dark or recovered (all statuses unchanged vs 12-03; the Rad/Aventon browser-UA Cloudflare 403 was worked around with curl's default UA, data complete, so rad_oem stays OK). rad_display_cover hold-vs-KEEP_HUNTING Boss decision still pending (default hold WATCH applied) — not re-alerted.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA curl 403 Cloudflare interstitial ~08:54 MST (3rd episode); plain curl UA 200 on all Rad URLs, data complete; 1 US flip (RadRunner 3/Max Passenger Package OOS->IN)",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser-UA 403, plain curl UA 200; 402 products, 7 flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "curl 9/9 SERPs (0 retries) + 3/3 DPs 200 (4th OK day); 3 first-seen named ASINs, competition only",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK; 0 retries (day 23)",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-11-30 (7 sig-fb-2026-11-30 + 3 retained sig-fb-2026-11-23 rad_display_cover rows)",
+  "lfmb_restock_days_in": 7,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "interstitial on browser UA 12-04 (3rd episode: 11-25, 12-01, 12-04); plain curl UA 200 -> OK, not BLOCKED",
+  "boss_message": "FYI, weekday-2026-12-04: quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user false. RESOLVED (post-run): rad_display_cover (opp-2aab8777) hold WATCH, Boss decided 12-01 and resent 12-04; recorded in config/score_overrides.yaml; no new buyer evidence today. (1) Rad catalog: Cloudflare 'Verifying your connection...' 403 is back on the run's browser-UA curl (all Rad US/CA/support + Aventon GETs ~08:54 MST; a browser-UA HEAD was still 403 with cf-mitigated: challenge at 08:58). curl's default UA got HTTP 200 on every URL, so data is complete → rad_oem OK (3rd episode after 11-25 and 12-01; watching — if the plain-UA read also starts failing, rad_oem goes BLOCKED and I'll flag it). 1 US flip: RadRunner 3/Max Passenger Package $139 OOS→IN (11-03 wave item; passenger never launch, no re-score). 0 US / 0 CA price changes. LFMB IN $119 day 7; SFMB IN day 18; rack-mount Small Basket IN day 15; RR2/Plus/RR1 Passenger Package, Passenger Bars and Cabooses still OOS; wave 25/31; US OOS 36 (37→36); CA 46. Holiday banner unchanged. (2) Amazon OK 4th day (curl 9/9 SERPs all first attempt + 3/3 DPs; 1–3★ streak 0). 3 first-seen Rad/Aventon-named ASINs, all competition only: B0HFBLT2MF RadRunner Plus Gen2 full bike cover $32.99 (also logged back on 10-13), B0DXPRL15B Aventon BC 280 display edge-guard bumper $14.99 (4.8★/19), B0H4YB6ZF5 brake pads $18.99. Neither cover is a Rad center-screen cover or left-pad visor. Fixed a diff.py bug: the first-seen history glob also matched the current run's own folder (it would have hidden every first-seen ASIN); checked 12-03 retroactively and its 0 first-seen holds. Line and Ride Rad liner still unavailable (day 5); organizer SERP still 0 rigid inserts. (3) Aventon 402 products (0 new/gone), 0 price changes, 7 flips none Path A (Tie Down Strap $21.99 IN→OOS is cargo tie-down context only); help via Zendesk API OK, 1 updated article ('Aventure M ACU Install', not basket/fender). (4) Etsy OK day 23 (21/21, 0 retries; only generic insert churn 1658→1681). EBR forum 0 new; Electric Bike Report OK (feed byte-identical, 0 new). YouTube 0 newly posted (6 in / 8 out rank churn, incl. older RadPaul sunlid LCD-cover video; 0 comments dated since 12-03; 4 clamp searches 0 relevant). Yotpo STALE day 48; MakerWorld BLOCKED day 41; Printables/eBay BLOCKED day 49 (fill-in: nothing new for Rad). FB carry unchanged (7 sig-fb-2026-11-30 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "Not urgent — weekday hunt 2026-12-04 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-04.jsonl + .csv (+ youtube_2026-12-04.jsonl); data/source_health/2026-12-04_weekday.csv + .json; data/scored/heat_2026-12-04.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-04, OOS run-days 0); data/opportunities/2026-12-04.csv + .jsonl; data/teardowns/2026-12-04.csv; data/invent/invent_candidates_2026-12-04.csv; data/alerts/2026-12-04.json. Changes vs 12-03: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED (Boss 12-01, resent 12-04): hold WATCH, no alert). Signals: 55 rows = 15 hunt + 10 carried FB rows (7 sig-fb-2026-11-30-* + 3 sig-fb-2026-11-23 display-cover rows, byte-identical) + 30 YouTube (32→30). All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health: all statuses unchanged vs 12-03 (27 sources); makerworld BLOCKED 40→41; rad_yotpo STALE 47→48; printables/ebay BLOCKED 48→49; everything else OK/SKIPPED as before; facebook_manual PARTIAL carried from weekly FB 11-30. rad_oem/aventon_oem/oem_help_rad stay OK but were read with curl's default UA after a Cloudflare 403 on the browser UA (detail text says so). Rad US: 1 flip (RadRunner 3/Max Passenger Package $139 OOS→IN), 0 US/CA price changes, US OOS 36. Amazon: 3 first-seen named ASINs (B0HFBLT2MF, B0DXPRL15B, B0H4YB6ZF5), competition only.",
+  "user_alert_draft": "",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}
