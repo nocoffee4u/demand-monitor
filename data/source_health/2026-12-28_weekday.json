@@ -1,64 +1,64 @@
 {
-  "ts": "2026-12-25T09:00:00-07:00",
+  "ts": "2026-12-28T09:05:00-07:00",
   "run_id": "weekday-2026-12-28",
   "alert_user": false,
   "sources": [
     {
       "name": "rad_oem",
       "status": "OK",
-      "detail": "products.json HTTP 200 US (all + accessories + spare-parts = 145 unique handles; 0 new / 0 gone vs 12-24; 0 product flips, 0 variant flips, 0 price changes; US OOS 8; LFMB IN $119 day 22, SFMB IN d33, RadRover rear rack still OOS; lfmb.js byte-identical) + CA radpowerbikes.ca HTTP 200 (139 handles, 0 flips, 0 price changes, OOS 46). US + CA merged catalogs byte-identical to 12-24. Browser-UA curl got 403 on Rad/Aventon URLs today; re-read with curl's default UA got 200 (data complete).",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "products.json HTTP 200 US (all + accessories + spare-parts = 145 unique handles; 0 new / 0 gone vs 12-25; 0 product flips, 0 variant flips, 0 price changes; US OOS 8; LFMB IN $119 day 23, SFMB IN d34, RadRover rear rack still OOS; lfmb.js byte-identical) + CA radpowerbikes.ca HTTP 200 (139 handles, 0 flips, 0 price changes, OOS 46). US + CA merged catalogs byte-identical to 12-25. Browser-UA curl got 403 on Rad/Aventon URLs today; re-read with curl's default UA got 200 (data complete).",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "ebr_forum",
       "status": "OK",
-      "detail": "Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) + 7 keyword searches HTTP 200 OK. 0 new threads vs 12-24 (Rad newest Thu 30 Jul 2026). Accessories: 1 bump of an existing non-Rad thread ('Excellent GCN primer on bike lights', bumped again Thu 24 Dec 2026 21:03Z, comments 63->64; no Rad mention) — not Path A. 7 keyword searches 0 new thread ids. | Weekly EBR dig 2026-12-28: Rad board RSS forums.electricbikereview.com/forum/rad-power-bikes/index.rss HTTP 200 (50 items), newest still 2026-07-30 (UL pack thread; liability only); item list identical to weekly 12-21 and weekday 12-25. Accessories RSS HTTP 200 (50): same threads as 12-21; non-Rad 'Excellent GCN primer on bike lights' (59495) bumped Thu 24 Dec 2026 21:03Z, last page rechecked, Dec 23-24 replies are generic light chat, no Rad accessory ask, not Path A. Baseline threads 59274, 58473, 56621, 13196, 57670, 59531 HTTP 200, post bodies unchanged vs 12-21. NOTHING_NEW vs 2026-12-21_ebr. Carried rows are from weekday-2026-12-25 until today's weekday hunt writes its own.",
-      "last_ok": "2026-12-28T08:54:15-07:00",
+      "detail": "Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) + 7 keyword searches HTTP 200 OK. 0 new threads and 0 bumps vs 12-25 (Rad newest Thu 30 Jul 2026; Accessories newest Thu 24 Dec 2026 21:03Z). 7 keyword searches 0 new thread ids. | Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) + 7 keyword searches HTTP 200 OK. 0 new threads vs 12-24 (Rad newest Thu 30 Jul 2026). Accessories: 1 bump of an existing non-Rad thread ('Excellent GCN primer on bike lights', bumped again Thu 24 Dec 2026 21:03Z, comments 63->64; no Rad mention) — not Path A. 7 keyword searches 0 new thread ids. | Weekly EBR dig 2026-12-28: Rad board RSS forums.electricbikereview.com/forum/rad-power-bikes/index.rss HTTP 200 (50 items), newest still 2026-07-30 (UL pack thread; liability only); item list identical to weekly 12-21 and weekday 12-25. Accessories RSS HTTP 200 (50): same threads as 12-21; non-Rad 'Excellent GCN primer on bike lights' (59495) bumped Thu 24 Dec 2026 21:03Z, last page rechecked, Dec 23-24 replies are generic light chat, no Rad accessory ask, not Path A. Baseline threads 59274, 58473, 56621, 13196, 57670, 59531 HTTP 200, post bodies unchanged vs 12-21. NOTHING_NEW vs 2026-12-21_ebr. Carried rows are from weekday-2026-12-25 until today's weekday hunt writes its own.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting",
-      "ts": "2026-12-25T09:00:00-07:00"
+      "ts": "2026-12-28T09:05:00-07:00"
     },
     {
       "name": "electric_bike_report",
       "status": "OK",
-      "detail": "electricbikereport.com/feed: browser-UA curl HTTP 200, 100 items, 0 new vs 12-24 (feed byte-identical to 12-24; newest 'Best Electric Cargo Bikes (2026): Family & Utility Picks', Wed 23 Dec 2026), 0 Rad mentions. | Weekly 2026-12-28: electricbikereport.com homepage HTTP 200 (Rad mentions are review-menu links only); /feed HTTP 200, 100 items; new since weekly 12-21: TWR Ep 115 (2026-12-27), Best Electric Cargo Bikes (2026-12-23), 18 Best Electric Bikes for Seniors (2026-12-23), Best Electric Bikes 2026 (2026-12-23), 9 Best Electric Bikes for Women (2026-12-22), plus re-surfaced Best Electric Bikes Under $1,000; article bodies checked, 0 Rad mentions in body, 0 Rad accessory gap articles.",
-      "last_ok": "2026-12-28T08:54:15-07:00",
+      "detail": "electricbikereport.com/feed: browser-UA curl HTTP 200, 100 items, 1 new vs 12-25 ('Commerce Department Probe Could Bring Battery Tariffs, Congress Passes Trail Repair Funding, Giant E-Bikes Return to the US | TWR Ep 115', Sun 27 Dec 2026), generic e-bike industry news, 0 Rad accessory mentions. | electricbikereport.com/feed: browser-UA curl HTTP 200, 100 items, 0 new vs 12-24 (feed byte-identical to 12-24; newest 'Best Electric Cargo Bikes (2026): Family & Utility Picks', Wed 23 Dec 2026), 0 Rad mentions. | Weekly 2026-12-28: electricbikereport.com homepage HTTP 200 (Rad mentions are review-menu links only); /feed HTTP 200, 100 items; new since weekly 12-21: TWR Ep 115 (2026-12-27), Best Electric Cargo Bikes (2026-12-23), 18 Best Electric Bikes for Seniors (2026-12-23), Best Electric Bikes 2026 (2026-12-23), 9 Best Electric Bikes for Women (2026-12-22), plus re-surfaced Best Electric Bikes Under $1,000; article bodies checked, 0 Rad mentions in body, 0 Rad accessory gap articles.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting",
-      "ts": "2026-12-25T09:00:00-07:00"
+      "ts": "2026-12-28T09:05:00-07:00"
     },
     {
       "name": "amazon",
       "status": "OK",
-      "detail": "OK (11th straight OK day) in round 1. Box curl (browser UA + cookie jar, no proxy/stealth): round 1 ~08:57-08:59 MST read 9/9 SERPs + 3/3 DPs (8/9 SERPs on the first attempt, display-cover SERP on attempt 2); no 503/robot pages, no retry rounds needed. 1-3* blocked streak 0. 0 first-seen Rad-named ASINs vs rad-hunt run-folder + repo history (2 first-seen non-Rad ASINs on the accessories SERP: Ridstar headlight, generic 48V charger), none Path A. The 'rad power ui remote mount' SERP returned 13 results / 3 Rad-named today (48 / 26 on 12-24; narrower set: battery mount bracket, RadExpand 5 + RadRunner 2 phone holders) — none a Rad UI remote clamp. Display-cover SERP still no Rad center-screen cover or left-pad visor.",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "OK (12th straight OK day) across 3 rounds. Box curl (browser UA + cookie jar, no proxy/stealth): R1 read 2/9 SERPs + 1/3 DPs (7 SERPs 503), R2 read 6/7 remaining SERPs + 2/2 DPs, R3 read final organizer SERP 200 -> 9/9 SERPs + 3/3 DPs complete. 1-3* blocked streak 0. 0 first-seen Rad-named ASINs vs rad-hunt run-folder + repo history (966 hist ASINs). 'rad power ui remote mount' SERP returned 48 results / 27 Rad-named (none a Rad UI remote clamp). Display-cover SERP 48 results / 4 Rad/Aventon-named, still no Rad center-screen cover or left-pad visor.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "amazon_product_pages",
       "status": "OK",
-      "detail": "curl DP HTTP 200 with real product markup on all 3 in round 1 (first attempt): B0FNL2Q87Q Line and Ride liner still Currently unavailable, $39.99, 3.8* (8); B0FLTJHDXG Retrospec In Stock $119.99, 3.4* (7); B0HHS1YVDK base plate In Stock $29.99, no ratings. No embedded AI review summaries. Critical-reviews page generic Amazon page (0 review markup).",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "curl DP HTTP 200 with real product markup on all 3 (B0FNL2Q87Q R1, B0FLTJHDXG + B0HHS1YVDK R2): B0FNL2Q87Q Line and Ride liner $39.99, 3.8* (8); B0FLTJHDXG Retrospec In Stock $119.99, 3.4* (7); B0HHS1YVDK base plate In Stock $29.99, no ratings. No embedded AI review summaries. Critical-reviews page generic Amazon page (0 review markup).",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "etsy",
       "status": "OK",
-      "detail": "openapi.etsy.com v3 listings/active keyword search HTTP 200 on all 21 query groups (38th OK day after the 11-03 outage; 0 retries; 1 count change vs 12-24: basket_organizer_insert 1788->1783, generic non-Rad inserts, 0 Rad-named new ids). Competition only.",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "openapi.etsy.com v3 listings/active keyword search HTTP 200 on all 21 query groups (39th OK day after the 11-03 outage; 0 retries; 1 count change vs 12-25: basket_organizer_insert 1783->1814, generic non-Rad inserts, 0 Rad-named new ids). Competition only.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "makerworld",
       "status": "BLOCKED",
-      "detail": "HTTP 403 on 13/13 searches (day 56 after 10-09 re-block). Competition counts carried from teardowns (MW 632673 RAD PAS Controller Mount, Cults3D 3138405 UI display mount).",
+      "detail": "HTTP 403 on 13/13 searches (day 57 after 10-09 re-block). Competition counts carried from teardowns (MW 632673 RAD PAS Controller Mount, Cults3D 3138405 UI display mount).",
       "last_ok": null,
-      "consecutive_failures": 56,
+      "consecutive_failures": 57,
       "owner": "forecasting"
     },
     {
@@ -72,16 +72,16 @@
     {
       "name": "youtube",
       "status": "OK",
-      "detail": "youtube_scan.py 7/7 searches OK; 30 signals (2 new / 2 gone video ids vs 12-24 rank churn; 0 videos posted since 12-24); yt_comments.py: 29/30 comment threads OK (1 commentsDisabled), 17 recent comments (13 on 12-24; 4 older comments newly visible with a rotated-in controller-upgrade video), 0 dated since 12-24, 0 WTB/DIY; 4 clamp searches 0 relevant. | Weekly EBR 2026-12-28: not run by this job; status carried from weekday-2026-12-25.",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "youtube_scan.py 7/7 searches OK; 31 signals (3 older 2016-2022 video ids rotated in / 2 gone vs 12-25 rank churn; 0 videos posted since 12-25); yt_comments.py: 30/31 comment threads OK (1 commentsDisabled), 17 recent comments, 0 dated since 12-25, 0 WTB/DIY; 4 clamp searches 0 relevant.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "facebook_manual",
       "status": "OK",
-      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE, next 2027-01-04); OK. Weekly 2026-12-21 read (weekly-fb-2026-12-21, commit ea3f89d9) carried: 5 sig-fb-2026-12-21 + 3 sig-fb-2026-11-23 = 8 FB rows, byte-identical to the 12-24 carry; no newer weekly FB commit; no new rad_display_cover hitch-rack/rain asks.",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "5 weekly groups + 1 monthly (All Brands NOT_DUE, next 2027-01-04); OK. Weekly 2026-12-21 read (weekly-fb-2026-12-21, commit ea3f89d9) carried: 5 sig-fb-2026-12-21 + 3 sig-fb-2026-11-23 = 8 FB rows, byte-identical to the 12-25 carry; no newer weekly FB commit; no new rad_display_cover hitch-rack/rain asks.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "manual"
     },
@@ -178,49 +178,49 @@
     {
       "name": "oem_help_rad",
       "status": "OK",
-      "detail": "https://www.radpowerbikes.com/pages/support HTTP 200 with plain curl UA (browser-UA curl 403 today). Visible text byte-identical to 12-24 (Extended Holiday Returns 11/15-12/31).",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "https://www.radpowerbikes.com/pages/support HTTP 200 with plain curl UA (browser-UA curl 403 today). Seasonal holiday greeting banner added ('We wish you a happy holiday season!'), otherwise unchanged vs 12-25.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "oem_help_aventon",
       "status": "PARTIAL",
-      "detail": "Official Zendesk Help Center API only (Boss-approved switch 2026-10-16; HTML home page not attempted). Day 7 PARTIAL: articles count 635 (unchanged vs 12-24; 682 baseline on 12-16); 7 pages read = 635 unique; 0 articles updated since the 12-24 read (latest still 'Level 4 ADV Rear Brake Assembly Install', updated 2026-12-23 21:59Z); 0 new articles; basket search 17 (unchanged vs 12-24). Secondary source; 5-day gate secondary, no harder scraping.",
+      "detail": "Official Zendesk Help Center API only (Boss-approved switch 2026-10-16; HTML home page not attempted). Day 8 PARTIAL: articles count 635 (unchanged vs 12-25; 682 baseline on 12-16); 7 pages read = 635 unique; 1 article updated since 12-25 ('Level/Trava ADV Taillight Harness Install', updated 2026-12-28 15:52Z, non-basket); 0 new articles; basket search 17 (unchanged vs 12-25). Secondary source; 5-day gate secondary, no harder scraping.",
       "last_ok": "2026-12-16T09:00:00-07:00",
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "owner": "forecasting"
     },
     {
       "name": "rad_yotpo",
       "status": "STALE",
-      "detail": "Store-wide POST filter.json OK (total 67,899 unchanged; newest still 2026-04-15 id 830222856; per-star 1/2/3 newest 2025-12-06/02/04; 15 accessory feeds 8,537 unchanged, 0 new / 0 gone ids vs 12-24). STALE day 63.",
+      "detail": "Store-wide POST filter.json OK (total 67,899 unchanged; newest still 2026-04-15 id 830222856; per-star 1/2/3 newest 2025-12-06/02/04; 15 accessory feeds 8,537 unchanged, 0 new / 0 gone ids vs 12-25). STALE day 64.",
       "last_ok": "2026-09-28T09:20:00-07:00",
-      "consecutive_failures": 63,
+      "consecutive_failures": 64,
       "owner": "forecasting"
     },
     {
       "name": "aventon_oem",
       "status": "OK",
-      "detail": "products.json pages 1+2 = 419 products (0 new / 0 gone vs 12-24), plain curl UA 200 (browser-UA curl 403). 0 price changes. 3 variant flips: aventon-fender-hardware Level Rear OOS->IN, aventon-headset-1 Sinch/Sinch ST/Sinch 2/Sinch 2.5 OOS->IN, aventon-ultro-mid-drive-motor Lower Side Cover IN->OOS; none Path A.",
-      "last_ok": "2026-12-25T09:00:00-07:00",
+      "detail": "products.json pages 1+2 = 419 products (0 new / 0 gone vs 12-25), plain curl UA 200 (browser-UA curl 403). 0 price changes, 0 product or variant flips vs 12-25.",
+      "last_ok": "2026-12-28T09:05:00-07:00",
       "consecutive_failures": 0,
       "owner": "forecasting"
     },
     {
       "name": "printables",
       "status": "BLOCKED",
-      "detail": "HTTP 403 on search (day 64); web-search fill-in 2026-12-25 shows only known items (Radrover 6+ Display Covers and UI Bracket 995999, Simple3D battery plug cover 71545, generic storage-basket organizers).",
+      "detail": "HTTP 403 on search (day 65); web-search fill-in 2026-12-28 shows only known items (Radrover 6+ Display Covers and UI Bracket 995999, RadRunner front rack mount 146242, 35A controller mount 162707).",
       "last_ok": null,
-      "consecutive_failures": 64,
+      "consecutive_failures": 65,
       "owner": "forecasting"
     },
     {
       "name": "ebay",
       "status": "BLOCKED",
-      "detail": "Sold search HTTP 403 (day 64); 2026-12-25 web-search fill-in shows only known items (HODSON MADE Rad LCD Display Upgrade cover 335373024998; other hits are Rad display units/meters, a Rad Mini handlebar clamp, or UK UI Remote units).",
+      "detail": "Sold search HTTP 403 (day 65); 2026-12-28 web-search fill-in shows only known items (HODSON MADE Rad LCD Display Upgrade cover 335373024998, Rad Mini handlebar clamp 235709297588, OEM UI Display meter 127739939615).",
       "last_ok": null,
-      "consecutive_failures": 64,
+      "consecutive_failures": 65,
       "owner": "forecasting"
     }
   ]
