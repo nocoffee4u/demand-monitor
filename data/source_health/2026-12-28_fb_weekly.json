@@ -1,0 +1,87 @@
+{
+  "ts": "2026-12-28T17:10:00Z",
+  "run_id": "weekly-fb-2026-12-28",
+  "alert_user": false,
+  "alert_reason": "",
+  "compared_to": "2026-12-21_fb",
+  "sources": [
+    {
+      "name": "fb_1654952334789041",
+      "status": "OK",
+      "detail": "Joined; chronological via ?sorting=CHRONOLOGICAL ('New posts'). 14 top-level posts loaded (13 in window Dec 21-27, oldest Dec 19). W1 Rad rear-rack fit/availability asks: Stuart C. Dec 23 Rover 5 back rack (2 reactions, 14 comments); Frankie T. Dec 27 RadRover Step-Thru 1 rear cargo rack fit (reactions not visible, 1 comment); Gintarė R. Dec 21 WTB Conestoga canopy, out of stock (3 reactions, 1 comment). Supporting evidence only for config-only off-back WATCH; rack structural-adjacent, no CAD. 0 flag-class hits.",
+      "group_name": "Rad Power Bikes Owners Community",
+      "group_id": "1654952334789041",
+      "cadence": "weekly",
+      "legacy_key": "facebook_rpboc",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "posts_loaded": 14,
+      "search_hits": null
+    },
+    {
+      "name": "fb_629167654165317",
+      "status": "OK",
+      "detail": "Joined; 'New posts' via sort control. 7 posts loaded (6 in window, oldest Dec 18). 1 log-only adjacent: 'Riviera Maya Grip' Dec 26 plug-and-play brighter headlamp for RadWagon 4 (electrical). 0 flag-class hits.",
+      "group_name": "Rad Power Bike Upgrades",
+      "group_id": "629167654165317",
+      "cadence": "weekly",
+      "legacy_key": "facebook_upgrades",
+      "url": "https://www.facebook.com/groups/629167654165317",
+      "posts_loaded": 7,
+      "search_hits": null
+    },
+    {
+      "name": "fb_860508022428626",
+      "status": "OK",
+      "detail": "Joined; 'New posts'. 12 posts loaded (4 in window, all Dec 22; oldest Dec 13). 0 accessory demand; 0 flag-class hits.",
+      "group_name": "Aventon Bikes",
+      "group_id": "860508022428626",
+      "cadence": "weekly",
+      "legacy_key": "facebook_aventon",
+      "url": "https://www.facebook.com/groups/860508022428626",
+      "posts_loaded": 12,
+      "search_hits": null
+    },
+    {
+      "name": "fb_333458264803610",
+      "status": "OK",
+      "detail": "Joined; OK (window covered; 40 of ~60 target loaded, 23 in window Dec 22-27, oldest Dec 15). W2: Zoe L. ~Dec 23-24 Aventure 2 display winter storage, doesn't know how to detach without removing cable (9 reactions, 12 comments; weak adjacent to display-cover class, not a cover ask). Log-only adjacent: Adam C. ~Dec 23 trailer quick-release hub adaptation (Vevor trailer) 18r/16c; Ray C. Dec 26 handlebar turning for van storage 4r/5c. Search terms basket/visor/glare/mount/rack/fender/cup holder/clip/clamp all 0 in-window except rack 1 and clamp 1 (same Ray C. handlebar post, comment match) with Dec-2026 filter. 3 repair log-only posts. 0 clear flag hits.",
+      "group_name": "Aventon Aventure Owners",
+      "group_id": "333458264803610",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "posts_loaded": 40,
+      "search_hits": 1
+    },
+    {
+      "name": "fb_2677348212546303",
+      "status": "OK",
+      "detail": "Joined; weekly keyword pass across all 8 terms (clamp, clip, mount, cover, broken plastic, cracked, snapped, replacement part); all 0 in-window. Newest hits: clamp Oct 23, clip Nov 6, mount Nov 15, cover Dec 15, broken plastic Dec 11, cracked Oct 28, snapped Oct 23, replacement part Dec 11 (first ~5 results checked per term, dates via timestamp hover; FB 'most recent' not strictly chronological). No new UI remote/display clamp breaks.",
+      "group_name": "Rad Power Bike Troubleshooters",
+      "group_id": "2677348212546303",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "posts_loaded": null,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_746195242754268",
+      "status": "NOT_DUE",
+      "detail": "monthly_watch; not due this week. Next due Mon 2027-01-04.",
+      "group_name": "eBikes All Brands Group",
+      "group_id": "746195242754268",
+      "cadence": "monthly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/ebikesallbrandsgroup",
+      "posts_loaded": null,
+      "search_hits": null
+    },
+    {
+      "name": "facebook_groups",
+      "status": "OK",
+      "detail": "5/5 weekly read and Joined, all OK (Aventure Owners window covered, 40 of ~60 target loaded); All Brands monthly NOT_DUE (next 2027-01-04). 0 clear flag-class hits; log-only/WATCH: W1 Rad rear-rack fit/availability asks (rpboc) + W2 Aventure 2 display winter storage, plus 3 adjacent log-only posts; near NOTHING_NEW, flag=false; alert_user=false",
+      "cadence": "weekly"
+    }
+  ]
+}
