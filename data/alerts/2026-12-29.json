@@ -1,0 +1,115 @@
+{
+  "ts": "2026-12-29T08:57:49-07:00",
+  "run_id": "weekday-2026-12-29",
+  "alert_user": false,
+  "reason": "none",
+  "summary": "No alert: no card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE; teardowns carried). Important sources hold their 12-28 status (rad_oem OK, rad review feed STALE day 65 long-running, ebr_forum OK, electric_bike_report OK, youtube OK, etsy OK, amazon OK — 9/9 SERPs + 3/3 DPs read in round 1; MakerWorld BLOCKED day 58 long-running). No source status change: secondary oem_help_aventon stays PARTIAL day 9 (Zendesk API article list count 635, unchanged vs 12-28; 682 baseline on 12-16; basket search 17) — not an important source and no decision waits on it; 5-day gate secondary. FB carry updated to the newer weekly FB 2026-12-28 set (10 rows). rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask -> no re-raise. Amazon 1-3* BLOCKED streak 0.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "products.json HTTP 200 US (all + accessories + spare-parts = 145 unique handles; 0 new / 0 gone vs 12-28; 0 product flips, 0 variant flips, 0 price changes; US OOS 8; LFMB IN $119 day 24, SFMB IN d35, RadRover rear rack still OOS; lfmb.js byte-identical) + CA radpowerbikes.ca HTTP 200 (139 handles, 0 flips, 0 price changes, OOS 46). US + CA merged catalogs byte-identical to 12-28. Browser-UA curl got 200 on Rad/Aventon URLs today (403 on 12-28); repeat read with curl's default UA also 200 (data complete).",
+      "alert_worthy": false
+    },
+    {
+      "name": "rad_yotpo",
+      "status": "STALE",
+      "note": "Store-wide POST filter.json OK (total 67,899 unchanged; newest still 2026-04-15 id 830222856; per-star 1/2/3 newest 2025-12-06/02/04; kw remote=56, bracket=277, clamp=108, glare=11 unchanged; same review ids in all 9 store queries). All 15 accessory product feeds paged per-star (1/2/3) + normal until empty and merged by review id: 8,537 unique reviews (0 new / 0 gone vs 12-28; newest accessory review still 2025-12-03). STALE day 65.",
+      "alert_worthy": false
+    },
+    {
+      "name": "ebr_forum",
+      "status": "OK",
+      "note": "Light weekday check: forums.electricbikereview.com Rad RSS (50) + Accessories RSS (50) + 7 keyword searches HTTP 200 OK. 0 new threads and 0 bumps vs 12-28 (Rad newest still Thu 30 Jul 2026; Accessories newest still Thu 24 Dec 2026 14:03 MST). All 7 keyword searches 0 new thread ids vs 12-28.",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "electricbikereport.com/feed HTTP 200, 100 items, 0 new items vs 12-28 (feed byte-identical). Newest remains 'Commerce Department Probe Could Bring Battery Tariffs, Congress Passes Trail Repair Funding, Giant E-Bikes Return to the US | TWR Ep 115' (Sun 27 Dec 2026).",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "youtube_scan.py 7/7 searches OK: 32 videos (rank churn vs 12-28: 5 older videos from 2018-2025 rotated in, 4 rotated out; 0 videos posted since 12-28; newest upload in set 2026-07-02). yt_comments.py: 31/32 comment threads OK (1 commentsDisabled), 21 recent comments (>=2026-09-01), 0 new comments dated since 12-28; 4 older comments (2026-09-04 to 2026-11-05) newly visible on the rotated-in E-Bike Display Wiring video, unrelated to Rad accessories; 0 Path A WTB/DIY. 4 UI remote/display clamp searches HTTP 200, 0 relevant.",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "Etsy API v3 listings/active HTTP 200 on all 21 query groups (40th OK day; 0 retries). 3 count changes vs 12-28: basket_organizer_insert 1814->1831 (+17; 26 listing ids in and 26 out, generic tool and storage inserts); ebike_basket_organizer 5->7 (new: Velotric front basket organizer for a 40 oz tumbler, $44.67, and KLICKfix wall mount bracket, $25.99); ebike_cup_holder 13->14 (same new Velotric organizer). 0 Rad-named new ids. All Rad/Aventon queries unchanged (display_cover 6, rad_basket 16, rad_basket_organizer 1, rad_basket_cup_holder 0, rad_power_visor 0, visor 2, rad_display_mount 2, rad_remote_cover 3, rad_ui_remote 1, rad_remote_mount 0, aventon_basket 4). Competition only.",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "Amazon OK (13th straight OK day; 9/9 SERPs + 3/3 DPs read in curl round 1, each on the first attempt, browser UA + cookie jar, no proxy/stealth; 1-3* blocked streak 0). 2 first-seen Rad/Aventon-named ASINs and 2 first-seen ASINs in total across all 9 SERPs vs rad-hunt run-folder + repo history (966 historical ASINs). 'rad power ui remote mount' SERP returned 12 results / 3 Rad-named (48 / 27 on 12-28): battery mount bracket B0HR55T5ZS $59.90 and Rad phone holders B0HDPJ4S7S and B0HDZBP7ZT ($29.99 each); none a Rad UI remote clamp. Display-cover SERP 48 results / 6 Rad/Aventon-named: Rad LCD Display Meter $99, Rad UI Display Meter $95, RadRover 6+ and RadCity 5+ whole-bike covers $46.99, RadWagon 4 battery terminal cover $21.99, Aventon Level.3 dashboard rain cover $14.77; no Rad center-screen display cover or left-pad visor. First-seen Rad-named items are two whole front baskets (B0H8N4SGL4 RadTrike, B0H8N3HXHF RadRunner Plus; $68.99 each); first-seen others are two generic SW900 display covers ($8.99, $7.90). Organizer SERP 48 results / 18 Rad-named (5 on 12-28): 15 whole front baskets, 1 soft Rad-fit liner $34.99, 1 bottle-cage bracket $29.99 and 1 base plate $32.99; no rigid divider/organizer insert. Passenger SERP 44 results / 2 Rad-named saddles.",
+      "alert_worthy": false
+    },
+    {
+      "name": "makerworld",
+      "status": "BLOCKED",
+      "note": "HTTP 403 on 13/13 searches (day 58 after 10-09 re-block). Competition counts carried from teardowns (MW 632673 RAD PAS Controller Mount, Cults3D 3138405 UI display mount).",
+      "alert_worthy": false
+    },
+    {
+      "name": "oem_help_aventon",
+      "status": "PARTIAL",
+      "note": "Official Aventon Zendesk Help Center API only (Boss-approved switch 2026-10-16; HTML home page not attempted). Day 9 PARTIAL: articles count 635 (unchanged vs 12-28; 682 baseline on 12-16); 7 pages read = 635 unique; 48 existing articles updated since the 12-28 read (Level/Trava ADV install guides, bike manuals and assembly guides; 23 with changed body text; latest 2026-12-28 19:21 MST); none has basket in its title; 0 new / 0 removed articles; basket search 17, same article ids as 12-28. Secondary source; 5-day gate secondary, no harder scraping.",
+      "alert_worthy": false
+    },
+    {
+      "name": "printables",
+      "status": "BLOCKED",
+      "note": "HTTP 403 on search (day 66); web-search fill-in 2026-12-29 returned Radrover 6+ Display Covers and UI Bracket (995999) and free charge-port/battery covers (1370322, 1174693, 1191401, 71545).",
+      "alert_worthy": false
+    },
+    {
+      "name": "ebay",
+      "status": "BLOCKED",
+      "note": "Sold search HTTP 403 (day 66); 2026-12-29 web-search fill-in returned the known LCD Display Upgrade cover (335373024998), three Rad-named display listings and an Etsy cover; sold prices NEEDS DATA.",
+      "alert_worthy": false
+    },
+    {
+      "name": "context_dev",
+      "status": "SKIPPED",
+      "note": "context_paid_abandoned — paid Context.dev abandoned 2026-09-22 (credits exhausted, HTTP 401 on 2026-09-24); monitors not called. All context_* SKIPPED. NEVER DOWN, never alert.",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_partial_days": 0,
+  "amazon_serp_failed_round1": 0,
+  "amazon_serp_recovered_round2": 0,
+  "amazon_serp_recovered_round3": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_partial_days": 9,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-28 (7 sig-fb-2026-12-28 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 2026-12-28 commits 783a0cc7/2b1401bf, byte-identical)",
+  "lfmb_restock_days_in": 24,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "browser-UA curl 200 on Rad/Aventon URLs 12-29 (no challenge today; 403 on 12-28); plain curl UA repeat read also 200; data complete; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-29 (Tue): quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — hold-WATCH decision RESOLVED and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with oem_gap 0, OOS run-days 0). Rad US and CA unchanged; LFMB IN $119 day 24. Amazon OK (13th straight OK day; 9/9 SERPs + 3/3 DPs read in curl round 1, each on the first attempt, browser UA + cookie jar, no proxy/stealth; 1-3* blocked streak 0). 2 first-seen Rad/Aventon-named ASINs and 2 first-seen ASINs in total across all 9 SERPs vs rad-hunt run-folder + repo history (966 historical ASINs). 'rad power ui remote mount' SERP returned 12 results / 3 Rad-named (48 / 27 on 12-28): battery mount bracket B0HR55T5ZS $59.90 and Rad phone holders B0HDPJ4S7S and B0HDZBP7ZT ($29.99 each); none a Rad UI remote clamp. Display-cover SERP 48 results / 6 Rad/Aventon-named: Rad LCD Display Meter $99, Rad UI Display Meter $95, RadRover 6+ and RadCity 5+ whole-bike covers $46.99, RadWagon 4 battery terminal cover $21.99, Aventon Level.3 dashboard rain cover $14.77; no Rad center-screen display cover or left-pad visor. First-seen Rad-named items are two whole front baskets (B0H8N4SGL4 RadTrike, B0H8N3HXHF RadRunner Plus; $68.99 each); first-seen others are two generic SW900 display covers ($8.99, $7.90). Organizer SERP 48 results / 18 Rad-named (5 on 12-28): 15 whole front baskets, 1 soft Rad-fit liner $34.99, 1 bottle-cage bracket $29.99 and 1 base plate $32.99; no rigid divider/organizer insert. Passenger SERP 44 results / 2 Rad-named saddles. Etsy: 3 count changes, all non-Rad competition (generic organizer inserts 1814->1831, ebike basket organizer 5->7, ebike cup holder 13->14). EBR forum and Electric Bike Report: 0 new items. YouTube: 32 videos, 0 posted since 12-28, 0 new comments since 12-28. 5 weekly groups + 1 monthly (All Brands NOT_DUE, next 2027-01-04); OK. Newer weekly 2026-12-28 read (weekly-fb-2026-12-28, commits 783a0cc7 and 2b1401bf) carried: 7 sig-fb-2026-12-28 + 3 sig-fb-2026-11-23 = 10 FB rows, byte-identical to the current 12-28 branch files (replaces the 5 previously carried sig-fb-2026-12-21 rows). Weekly result near NOTHING_NEW, flag=false: log-only Rad rear-rack fit/availability asks, Aventure 2 display winter-storage question (not a cover ask) and adjacent posts; no new UI remote/display clamp breaks; no new rad_display_cover hitch-rack/rain asks. Facebook not read by this weekday hunt. Yotpo STALE day 65; MakerWorld BLOCKED day 58; Printables/eBay BLOCKED day 66; Aventon help PARTIAL day 9. X SKIPPED by rule; Reddit retired; Context monitors SKIPPED (paid Context abandoned 2026-09-22; credits exhausted 401 on 2026-09-24). Draft only; not sent.",
+  "ui_bot_note": "priority: normal (not urgent) — weekday hunt 2026-12-29 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-29.jsonl + .csv (+ youtube_2026-12-29.jsonl); data/source_health/2026-12-29_weekday.csv + .json; data/scored/heat_2026-12-29.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-29, OOS run-days 0); data/opportunities/2026-12-29.csv + .jsonl; data/teardowns/2026-12-29.csv; data/invent/invent_candidates_2026-12-29.csv; data/alerts/2026-12-29.json. Changes vs 12-28: no card status, score or teardown_status deltas (12 cards); FB carry now the weekly 2026-12-28 set (10 rows); 2 first-seen Amazon Rad-fit whole front baskets and a few non-Rad Etsy additions (competition only); no source status change.",
+  "user_alert_draft": "none",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ],
+  "date": "2026-12-29"
+}
