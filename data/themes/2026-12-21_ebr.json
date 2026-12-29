@@ -1,0 +1,20 @@
+{
+  "id": "theme-ebr-2026-12-21",
+  "ts": "2026-12-21T16:00:00Z",
+  "window": "weekly-ebr-2026-12-21",
+  "sources_readable": [
+    "ebr_forum",
+    "electricbikereport"
+  ],
+  "sources_failed": [],
+  "nothing_new": true,
+  "compared_to": "2026-12-14_ebr",
+  "notes": "Weekly EBR dig 2026-12-21: Rad board RSS forums.electricbikereview.com/forum/rad-power-bikes/index.rss OK (HTTP 200, 50 items; the electricbikereview.com host without 'forums.' returns 404), newest Rad activity still 2026-07-30; item list identical to weekly 12-14 and to weekday 12-18. Accessories RSS OK (50): item list identical to weekly 12-14 and weekday 12-18; newest activity still 2026-12-12 'buying new QR skewer - any brand recommendations?' (thread 59531, non-Rad, not Path A); no Rad accessory-demand threads. Baseline threads (59274 lock recommendations, 58473 hardwired headlight, 56621 display condensation, 13196 known issues, 57670 phone charging, plus 59531) HTTP 200; post bodies identical to the 12-14 copies, no new posts. NOTHING_NEW vs 2026-12-14_ebr. Electric Bike Report: homepage HTTP 200 (Rad mentions are review-menu links only) + feed HTTP 200 (100 items); new since 12-14/12-18: TWR Ep 114 (2026-12-20), Best Electric Bikes for Kids and Teens (2026-12-18), TWR Ep 113 (2026-12-13); article bodies checked, 0 Rad mentions in body, no Rad accessory gap. Context mon_d85e4369 / mon_d44aec3d: context_paid_abandoned (paused since 2026-09-22) - SKIPPED. No weekday-2026-12-21 snapshot existed at run time, so source_health 2026-12-21_weekday is a full carry of weekday-2026-12-18 rows (27 sources, youtube included as OK carried) with ebr_forum and electric_bike_report updated; the weekday hunt should overwrite the carried rows. nothing_new is vs prior accessory themes only, not a dark-source claim.",
+  "themes": [],
+  "liability_notes_not_themes": [
+    "UL certified replacement battery packs (delivery early Oct 2026) - battery liability",
+    "CPSC battery recall thread - liability",
+    "Infinite Battery mount tutorial - battery/mount liability",
+    "Rad January funding / Rad Life Mobility crowdfunding - funding chatter"
+  ]
+}

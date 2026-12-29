@@ -1,0 +1,88 @@
+{
+  "ts": "2026-12-15T09:00:00-07:00",
+  "run_id": "weekday-2026-12-15",
+  "alert_user": false,
+  "reason": "none",
+  "summary": "No alert: no card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). Important sources hold their 12-14 status (rad_oem, rad review feed STALE d55 long-running, ebr_forum, electric_bike_report, youtube, etsy, amazon OK — Amazon needed a round-2 retry (8/9 SERPs 503 in round 1) but all 9 read, so not dark; MakerWorld BLOCKED d48 long-running). rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask → no re-raise. Amazon 1–3★ BLOCKED streak 0.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA 200 on all Rad URLs ~08:52 MST, no Cloudflare interstitial; 0 flips, 0 price changes (US+CA byte-identical to 12-14)",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 418 products (+1 Mid Drive Lockring), 0 price changes, 4 flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "round 1: 8/9 SERPs 503 after 3 attempts (display cover 200 on attempt 3); round 2 same curl/UA/jar: 8/8 200 first attempt -> 9/9 readable; 1 first-seen Rad-named ASIN (B0H5HPG43Y brake pads, not Path A); 1-3* streak 0",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "OK",
+      "note": "curl DP 200 on 3/3 (B0HHS1YVDK on round 2 attempt 3)",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK (day 30), 0 retries",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser UA 200, 100 items, 0 new",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "7/7 searches; 30 videos; 0 newly posted; commentThreads 30/30",
+      "alert_worthy": false
+    },
+    {
+      "name": "facebook_manual",
+      "status": "OK",
+      "note": "weekly FB 12-14 (8970d39) patched OK; 8 sig-fb-2026-12-14 rows carried",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_partial_days": 0,
+  "amazon_serp_failed_round1": 8,
+  "amazon_serp_recovered_round2": 8,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-14 (8 sig-fb-2026-12-14 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 12-14 commit 8970d39, byte-identical)",
+  "lfmb_restock_days_in": 14,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-15 (browser UA 200; plain UA re-read also 200); last episode 12-08 (4th after 11-25, 12-01, 12-04) - always handled with plain curl UA, data complete, never BLOCKED; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-15 (Tue): quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user FALSE (no card crossed/dropped WATCH, no new DESIGN gate, no important source first went dark or recovered). (1) Rad: 0 US/CA flips, 0 variant flips, 0 price changes (US and CA catalogs byte-identical to 12-14). No Cloudflare interstitial (browser UA 200). US OOS 7 unchanged (6 accessories incl. RadRover rear rack $99 + RadWagon bike); LFMB IN $119 day 14; SFMB IN day 25; rack-mount Small Basket IN day 22; CA 46 OOS. (2) Aventon 418 products (+1: Mid Drive Lockring $9.99, not Path A), 0 price changes, 4 variant flips none Path A (Level 4 ADV bike, Thule Yepp child seat colors, Soltera rotor); help via Zendesk API OK (682 articles, 0 new/updated). (3) Amazon OK but needed the round-2 retry: round 1 got 503 bot-pages on 8/9 SERPs (display cover read on attempt 3); round 2 (same curl/UA/cookie jar, no proxy) read all 8 on the first attempt → 9/9; DPs 3/3. 1 first-seen Rad-named ASIN, B0H5HPG43Y Rad-fit brake pads $15.19 (not Path A); 1–3★ BLOCKED streak 0. Etsy OK day 30 (21/21, 0 retries; generic organizer insert 1687→1671 non-Rad churn; 0 first-seen Rad listings). (4) EBR Rad forum 0 new (Accessories 0 new / 0 bumps); Electric Bike Report 0 new; no display-cover re-raise. YouTube 0 newly posted (30 videos; 3 in / 4 out rank churn — RadPaul 2019/2020 display-cover demos and the 2023 RadRunner cupholder how-to rotated back in, old uploads; 0 comments dated since 12-14). FB carry now the weekly FB 12-14 set (8970d39: 8 sig-fb-2026-12-14 rows + the 3 sig-fb-2026-11-23 display-cover rows, byte-identical); its log-only items (undated Aventure cup-holder / small-item basket asks, undated Troubleshooters charge-port clip-cover ask, outside-window rpboc kickstand / console band / Thule Yepp rack OOS) don't move any card. facebook_manual OK (weekly FB 12-14 patch). Yotpo STALE day 55; MakerWorld BLOCKED day 48; Printables/eBay BLOCKED day 56 (fill-ins: known items only). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "priority: true — weekday hunt 2026-12-15 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-15.jsonl + .csv (+ youtube_2026-12-15.jsonl); data/source_health/2026-12-15_weekday.csv + .json; data/scored/heat_2026-12-15.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-15, OOS run-days 0); data/opportunities/2026-12-15.csv + .jsonl; data/teardowns/2026-12-15.csv; data/invent/invent_candidates_2026-12-15.csv; data/alerts/2026-12-15.json. Changes vs 12-14: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — pending_boss_decisions []). alert_user FALSE. Signals: 56 rows = 15 hunt + 11 carried FB rows (8 sig-fb-2026-12-14 from weekly FB 12-14 commit 8970d39 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical to the 12-14 file) + 30 YouTube. All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health (27 sources): no status changes; makerworld BLOCKED 47→48; rad_yotpo STALE 54→55; printables/ebay BLOCKED 55→56; amazon OK (9/9 SERPs after round-2 retry; round 1 8/9 503); etsy OK day 30; facebook_manual OK carried from the weekly FB 12-14 patch (was PARTIAL from 12-07 in the 12-11 snapshot); everything else OK/SKIPPED as before. No Cloudflare interstitial (browser UA 200 on Rad/Aventon/EBR Report). Rad US/CA: 0 flips, 0 price changes. Aventon 418 (+1 Mid Drive Lockring; 0 price changes; 4 flips, none Path A). EBR Report 0 new. Amazon: 1 first-seen Rad-named ASIN (B0H5HPG43Y brake pads, not Path A); 1–3★ streak 0. Drive ids: opportunities 14QkaDUy_Ev9qrWRoTZrjOODWBHD0yLlq, heat 1p1GzHcJuYPhNKuVo1pudtKeduDHPAM0z, invent 1T89PbNCTs_wDiEqc1PHuy8EZjyfKrrYQ, teardowns 1lrmRIIqRo0-zOvD7tkuh8m8hNKYHfl1Z, signals 1-0P3SgZfovvjCMPWsKKKsEFvVvBJrQJ3, source_health 14MDHkShVXNhArupoeqTYWuJkPpdbJRGS (alerts copy uploaded after this note was written; its id is in the run report).",
+  "user_alert_draft": "none",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}

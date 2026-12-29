@@ -1,0 +1,96 @@
+{
+  "ts": "2026-12-21T09:00:00-07:00",
+  "run_id": "weekday-2026-12-21",
+  "alert_user": false,
+  "reason": "none",
+  "summary": "No alert: no card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). Important sources hold their 12-18 status (rad_oem, rad review feed STALE d59 long-running, ebr_forum, electric_bike_report, youtube, etsy, amazon OK — Amazon needed round-2/3 retries (1/9 SERPs in round 1) but all 9 SERPs + 3 DPs were read by round 3, so not dark; MakerWorld BLOCKED d52 long-running). No source status change: secondary oem_help_aventon stays PARTIAL day 3 (further recovered: article list count 610 vs 682 on 12-16; basket search 17; Abound basket install articles back) — not an important source and no decision waits on it. rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask → no re-raise. Amazon 1–3★ BLOCKED streak 0.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA 200 on all Rad URLs ~08:55 MST, no Cloudflare interstitial; 1 US flip (Rad Battery Charger (MY2025) $65 IN->OOS, spare part), 0 price changes (CA merged catalog + LFMB .js byte-identical to 12-18)",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 419 products (0 new/gone), 0 price changes, 19 variant flips, none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "oem_help_aventon",
+      "status": "PARTIAL",
+      "note": "PARTIAL day 3, further recovered but not baseline: Zendesk Help Center API article list count 610 vs 682 on 12-16 (242 on 12-18); all articles bulk-touched 12-17/18; basket search 17 (8 on 12-18; 16 on 12-16); Abound basket install articles back; secondary source, no decision waits on it",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "round 1: 1/9 SERPs; round 2 same curl/UA/jar: 1/8; round 3: 7/7 SERPs + 3/3 DPs -> 9/9 readable; 2 first-seen Rad-named ASINs (B0GYD8XP3X headlight, B0H2XH8M8G clutch brake levers), neither Path A; 1-3* streak 0",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "OK",
+      "note": "curl DP 200 on 3/3 in round 3 (first attempt; rounds 1-2 robot pages)",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK (day 34), 0 retries",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser UA 200, 100 items, 3 new vs 12-18 feed (TWR Ep 114, Kids and Teens list, TWR Ep 113), 0 Rad mentions",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "7/7 searches; 31 videos; 0 posted since 12-18; commentThreads OK 29/31 (2 commentsDisabled)",
+      "alert_worthy": false
+    },
+    {
+      "name": "facebook_manual",
+      "status": "OK",
+      "note": "weekly FB 12-14 (8970d39) patched OK; no newer weekly FB commit; 8 sig-fb-2026-12-14 rows carried",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_partial_days": 0,
+  "amazon_serp_failed_round1": 8,
+  "amazon_serp_recovered_round2": 1,
+  "amazon_serp_recovered_round3": 7,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_partial_days": 3,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-14 (8 sig-fb-2026-12-14 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 12-14 commit 8970d39, byte-identical)",
+  "lfmb_restock_days_in": 18,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-21 (browser UA 200); last episode 12-08 (4th after 11-25, 12-01, 12-04) - always handled with plain curl UA, data complete, never BLOCKED; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-21 (Mon): quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user FALSE (no card crossed/dropped WATCH, no new DESIGN gate, no important source first went dark or recovered). No source status change. oem_help_aventon stays PARTIAL (day 3), further recovered but not back to baseline: the official Zendesk Help Center API articles list count is 610 vs 682 on 12-16 (242 on 12-18), the basket search returns 17 (8 on 12-18; 16 on 12-16) and the Abound rear-rack basket install articles are back. Secondary source; no card waits on it; no new vendor. Weekly EBR 12-21 (6da396a) committed before this run: NOTHING_NEW; its source_health snapshot is merged so the EBR rows keep the weekly note. (1) Rad: 1 US flip — Rad Battery Charger (MY2025) $65 IN→OOS (spare part; no card relevance), 0 price changes (CA merged catalog byte-identical to 12-18); LFMB .js byte-identical. No Cloudflare interstitial (browser UA 200). US OOS 8 (7 on 12-18; 7 accessories incl. RadRover rear rack $99 + RadWagon bike); LFMB IN $119 day 18; SFMB IN day 29; rack-mount Small Basket IN day 26; CA 46 OOS. Support page visible text unchanged. (2) Aventon 419 products (0 new / 0 gone), 0 price changes, 19 variant flips, none Path A (IN→OOS Pace 5 REC fork, Level 3 Magura brake pad, Sinch headset, Abound spoke & nipple set; OOS→IN Ride Essentials Bundle L/R, 7 Level 3 bike variants, and several parts/locks). (3) Amazon OK but needed 3 rounds: round 1 read 1/9 SERPs (liner); round 2 (same curl/UA/cookie jar, no proxy) read 1/8 SERPs (cup holder); round 3 read the remaining 7 SERPs + all 3 DPs on the first attempt → 9/9 + 3/3. 2 first-seen Rad-named ASINs, neither Path A: B0GYD8XP3X Rad-fit headlight $25.49 and B0H2XH8M8G Rad clutch brake levers $26.21; display-cover SERP still no Rad center-screen cover or left-pad visor; Line and Ride liner still unavailable (16th day); Retrospec 3.4★ (7) unchanged; 1–3★ BLOCKED streak 0. Etsy OK day 34 (21/21, 0 retries; generic organizer insert 1675→1750, generic visor 3→2, both non-Rad churn; 0 first-seen Rad listings). (4) EBR Rad forum 0 new (Accessories 0 new / 0 bumps); Electric Bike Report 3 feed items new vs 12-18 (TWR Ep 114, Best Electric Bikes for Kids and Teens, TWR Ep 113), 0 Rad mentions; no display-cover re-raise. YouTube 0 posted since 12-18 (31 videos; 7 in / 7 out rank churn; 10 comments since 09-01, 0 newly visible, 0 dated since 12-18, 0 WTB/DIY). FB carry unchanged: weekly FB 12-14 set (8970d39; no newer weekly FB commit) — 8 sig-fb-2026-12-14 + 3 sig-fb-2026-11-23 rows, byte-identical. Yotpo STALE day 59; MakerWorld BLOCKED day 52; Printables/eBay BLOCKED day 60 (fill-ins: known items only — competition only). X SKIPPED by rule; Reddit retired; Context monitors SKIPPED (paid Context abandoned / credits exhausted).",
+  "ui_bot_note": "priority: normal (not urgent) — weekday hunt 2026-12-21 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-21.jsonl + .csv (+ youtube_2026-12-21.jsonl); data/source_health/2026-12-21_weekday.csv + .json; data/scored/heat_2026-12-21.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-21, OOS run-days 0); data/opportunities/2026-12-21.csv + .jsonl; data/teardowns/2026-12-21.csv; data/invent/invent_candidates_2026-12-21.csv; data/alerts/2026-12-21.json. Changes vs 12-18: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — pending_boss_decisions []). alert_user FALSE. Signals: 57 rows = 15 hunt + 11 carried FB rows (8 sig-fb-2026-12-14 from weekly FB 12-14 commit 8970d39 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical to the 12-18 file) + 31 YouTube (1 dropped irrelevant today). Source health (27 sources): 0 status changes; oem_help_aventon PARTIAL day 3 (consecutive_failures 2→3; further recovered — Zendesk API article list count 610 vs 682 on 12-16, basket search 17; secondary); makerworld BLOCKED 51→52; rad_yotpo STALE 58→59; printables/ebay BLOCKED 59→60; amazon OK (9/9 SERPs + 3/3 DPs after round-2/3 retries; round 1 1/9); etsy OK day 34; facebook_manual OK carried from the weekly FB 12-14 patch; weekly EBR 12-21 snapshot (6da396a) merged — EBR rows keep the weekly note. Rad US: 1 flip (Rad Battery Charger (MY2025) $65 IN→OOS, spare part), 0 price changes; CA unchanged. Aventon 419 (0 new, 0 price changes, 19 variant flips, none Path A). EBR Report 3 new feed items, 0 Rad. Amazon: 2 first-seen Rad-named ASINs (headlight, clutch brake levers), neither Path A; 1–3★ streak 0. Drive ids: opportunities 1-H_SEhCXztChfQs7fAoV9LoBqBLl4If3, heat 1kPCimZMV7zGni7dxvFgGrPWhnCoa1ccz, invent 1wgKKNkEDMhJWZI49psojyqCyiR6IS3KI, teardowns 199Vv6zF4F6T0raIxhjWxuWWAebkHihW-, signals 11a5Yic3yan1GA82tLxm6y62WW_jOHPJQ, source_health 1ruzNvonD01QkCcu66SwMl9QA1j1zMoXc, alerts 17SwRlu3wdbZz7wAHKCSgsZX1R8m5BWHB.",
+  "user_alert_draft": "none",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}

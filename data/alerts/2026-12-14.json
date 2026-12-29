@@ -1,0 +1,83 @@
+{
+  "ts": "2026-12-14T09:00:00-07:00",
+  "run_id": "weekday-2026-12-14",
+  "alert_user": false,
+  "reason": "none",
+  "summary": "No alert: no card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). Important sources hold their 12-11 status (rad_oem, rad review feed STALE d54 long-running, ebr_forum, electric_bike_report, youtube, etsy, amazon OK; MakerWorld BLOCKED d47 long-running). rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask → no re-raise. Amazon 1–3★ BLOCKED streak 0.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA 200 on all Rad URLs ~08:49 MST, no Cloudflare interstitial; 1 flip (RadWagon bike IN->OOS) + 1 variant flip; 3 RadRunner bike price changes; 0 accessory price changes",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 417 products (+6 spare parts), 0 price changes, 6 flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "OK",
+      "note": "curl 9/9 SERPs first attempt; 0 first-seen Rad-named ASINs; 1-3* streak 0",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "OK",
+      "note": "curl DP 200 on 3/3 first attempt",
+      "alert_worthy": false
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK (day 29)",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser UA 200, 100 items, 0 new (1 existing deals post re-dated)",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "7/7 searches; 31 videos; 0 newly posted; commentThreads 1 commentsDisabled",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_partial_days": 0,
+  "amazon_serp_failed_round1": 0,
+  "amazon_serp_recovered_round2": 0,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-07 (1 sig-fb-2026-12-07 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 12-07 commit 68d049e; no 12-14 FB commit on branch at run time)",
+  "lfmb_restock_days_in": 13,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-14 (browser UA 200); last episode 12-08 (4th after 11-25, 12-01, 12-04) - always handled with plain curl UA, data complete, never BLOCKED; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-14 (Mon): quiet. No card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user FALSE (no card crossed/dropped WATCH, no new DESIGN gate, no important source first went dark or recovered). (1) Rad: 1 US product flip — RadWagon Electric Cargo Utility Bike $1,799 IN→OOS (a bike); 1 variant flip — wheel-lock security chain 'Long' OOS→IN; 3 US price changes, all RadRunner bikes (+$100: $1,399→$1,499, Plus $1,699→$1,799, Max $2,199→$2,299); 0 accessory price changes; CA 0 flips / 0 price changes. No Cloudflare interstitial (browser UA 200). US OOS 7 (6 accessories incl. RadRover rear rack $99 + RadWagon bike); LFMB IN $119 day 13; SFMB IN day 24; rack-mount Small Basket IN day 21; CA 46 OOS. (2) Aventon 417 products (+6 Pace 5 REC / Ramblas / Abound spare parts published 12-11 afternoon PT, none Path A), 0 price changes, 6 variant flips none Path A; help via Zendesk API OK (682 articles, 0 new/updated). (3) Amazon OK: curl 9/9 SERPs + 3/3 DPs, all first attempt; 0 first-seen Rad-named ASINs; 1–3★ BLOCKED streak 0. Etsy OK day 29 (21/21; generic organizer insert 1690→1687 non-Rad churn; 0 first-seen Rad listings). (4) EBR Rad forum 0 new (Accessories: 1 bump of the non-Rad QR-skewer thread); weekly EBR 12-14 committed NOTHING_NEW (2fc3f1b) — its 12-14 source_health snapshot carried 12-11 rows, overwritten here with today's results (EBR rows keep the weekly note appended). Electric Bike Report 0 new (existing Black Friday deals post re-dated); hitch-rack reviews are editorial, not buyer posts → no display-cover re-raise. YouTube 0 newly posted (31 videos; 5 in / 4 out rank churn, older uploads; 0 comments dated since 12-11). FB carry unchanged (weekly FB 12-07 set, byte-identical; no 12-14 FB commit on the branch yet). Yotpo STALE day 54; MakerWorld BLOCKED day 47; Printables/eBay BLOCKED day 55 (fill-ins: known items only). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "priority: true — weekday hunt 2026-12-14 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-14.jsonl + .csv (+ youtube_2026-12-14.jsonl); data/source_health/2026-12-14_weekday.csv + .json (overwrites the weekly EBR 12-14 snapshot's carried 12-11 rows; ebr_forum/electric_bike_report details keep the weekly EBR note appended); data/scored/heat_2026-12-14.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-14, OOS run-days 0); data/opportunities/2026-12-14.csv + .jsonl; data/teardowns/2026-12-14.csv; data/invent/invent_candidates_2026-12-14.csv; data/alerts/2026-12-14.json. Changes vs 12-11: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — pending_boss_decisions []). alert_user FALSE. Signals: 50 rows = 15 hunt + 4 carried FB rows (1 sig-fb-2026-12-07 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical to 12-11) + 31 YouTube. All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health (27 sources): no status changes; makerworld BLOCKED 46→47; rad_yotpo STALE 53→54; printables/ebay BLOCKED 54→55; amazon OK (9/9 SERPs first attempt); etsy OK day 29; facebook_manual PARTIAL carried from the weekly FB 12-07 patch; everything else OK/SKIPPED as before. No Cloudflare interstitial (browser UA 200 on Rad/Aventon/EBR Report). Rad US: 1 flip (RadWagon bike IN→OOS) + 1 variant flip, 3 bike price changes, 0 accessory price changes. Aventon 417 (+6 spare parts; 0 price changes; 6 flips, none Path A). EBR Report 0 new. Amazon: 0 first-seen Rad-named ASINs; 1–3★ streak 0. Drive ids: opportunities 1N5xQ3M3OJ52OyvCKG8_ILrexAOGcJ0g0, heat 1u5gxkQm-xTF_kqKy2WNZS0TWUi0jnEnb, invent 1NyRlcRvmLJfAZp8IpkY07qnkNHWCIuPg, teardowns 1sYOVODF5vno5yCFqyjVHN1V9L94ZMsb_, signals 1LmfNBtjiIYcp_Vj3GCOHKBgz9JHQYLlm, source_health 1tT_0D1kUzRKC_fMXFll0ew-gmABiH8I6, alerts 1qZ7mN4bj4kyu-KYxEisEAwl1OS94-_-A.",
+  "user_alert_draft": "none",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ],
+  "weekly_ebr_2026_12_14": "commit 2fc3f1b NOTHING_NEW; wrote data/source_health/2026-12-14_weekday.* as a carry of 12-11 rows with ebr rows updated; weekday hunt overwrites non-EBR rows with today's results and appends the weekly EBR note to ebr_forum/electric_bike_report"
+}

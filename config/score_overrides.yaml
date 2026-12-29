@@ -1,0 +1,119 @@
+# Persistent scoring overrides for weekday Rad hunts.
+# There was no override mechanism before 2026-11-30; this file is the
+# minimal one. Weekday runs copy the previous heat file — still apply
+# these rules so a recopy or a live-catalog recompute cannot silently
+# undo a Boss decision. Helper: tools/apply_score_overrides.py
+#
+# Do not invent sales, prices, counts, or quotes. Do not scrape Reddit,
+# X, or Facebook here. Never push these rules to main.
+
+version: 1
+updated: 2026-11-30
+approved_by: Boss
+
+# --------------------------------------------------------------------------
+# LFMB oem_gap (opp-5a782a21 / rad_large_front_mounted_basket)
+# --------------------------------------------------------------------------
+# Boss applied 2026-11-30: oem_gap 1→0 after the US Large Front-Mounted
+# Basket was IN STOCK at $119 on run-days 2026-11-26, 2026-11-27, and
+# 2026-11-30. Status stays WATCH (load-path no-go either way).
+#
+# Scoring method for this held card: do not run a full stitch_heat_v2
+# rescore of the stored wtb/diy/howto counts (that would jump unmet
+# 55→79). Apply only the oem_gap term delta to the held unmet_demand,
+# then recompute heat = round(unmet * (1 - 0.35 * competition_density)).
+# On 2026-11-30 that was 35*(log1p(5.5)-log1p(7)) ≈ −7.27, rounds to
+# −7, so held 55/0.48/46 → 48/0.48/40.
+#
+# Revert: if the US Large Front-Mounted Basket is out of stock for 3
+# straight weekday run-days, set oem_gap back to 1 and apply the same
+# delta method in reverse. A one- or two-day OOS dip does not revert.
+# Track the counter in data/scored/oem_gap_state.json.
+
+oem_gap_overrides:
+  rad_large_front_mounted_basket:
+    opportunity_id: opp-5a782a21
+    oem_gap: 0
+    status: WATCH
+    approved: 2026-11-30
+    approved_by: Boss
+    apply_method: held_baseline_plus_oem_gap_formula_delta
+    held_unmet_before_apply: 55
+    held_heat_before_apply: 46
+    revert_rule: set oem_gap back to 1 after 3 straight weekday run-days out of stock (US Large Front-Mounted Basket)
+    revert_after_oos_run_days: 3
+    stock_handle: large-front-mounted-basket
+    stock_market: US
+    state_file: data/scored/oem_gap_state.json
+
+# --------------------------------------------------------------------------
+# rad_display_cover (opp-2aab8777)
+# --------------------------------------------------------------------------
+# Boss 2026-11-30: open a WATCH card for center-screen display covers
+# that protect the screen from weather or while the bike rides on a
+# hitch rack. Different shape and job from SOMO-RAD-SUN-01 (left-pad
+# glare hood). Older RadRunner Plus has a single center LCD.
+#
+# Score only from buyer evidence. The 11-23 Facebook rows listed below
+# count toward this card and must not be counted as SUN-01 support
+# (they were already product_key=rad_display_cover; tags/summaries on
+# the 11-30 carry were updated to drop supports_sun01 / launch_flag).
+# The 11-23 theme file still has the historical "supports SUN-01"
+# label — this override supersedes it.
+#
+# Not a launch-three SKU (launch three remain SUN-01, organizer, clamp).
+# alert_user is true only if suggested_next reaches DESIGN.
+# No complete teardown → cannot go above WATCH.
+# 2026-11-30 first score used tools/stitch_heat_v2.py on the inputs
+# recorded in the heat row and in this file.
+
+cards:
+  rad_display_cover:
+    opportunity_id: opp-2aab8777
+    pain: center-screen weather/hitch-rack display cover
+    status: WATCH
+    launch_three: false
+    alert_user_only_if: DESIGN
+    distinct_from: SOMO-RAD-SUN-01
+    approved: 2026-11-30
+    approved_by: Boss
+    carry_on_future_weekday_runs: true
+    score_only_from_buyer_evidence: true
+    first_score:
+      run_id: weekday-2026-11-30
+      unmet_demand: 93
+      competition_density: 0.3
+      heat: 83
+      wtb_count: 2
+      diy_workaround_count: 1
+      howto_install_count: 0
+      oem_gap: 1
+      oem_in_stock_substitute: false
+      source_diversity: 0.25
+      recency_boost: 0.35
+      evidence_7d: 0
+      etsy_count: 6
+      makerworld_count: 0
+      makerworld_note: BLOCKED — density NEEDS DATA; 0 used in the formula, not invented
+      teardown_status: PARTIAL
+    signal_ids:
+      - sig-fb-2026-11-23-rad-display-cover-hitch-rack-wengrod   # WTB: Nov 12 2026 hitch-rack cover ask
+      - sig-fb-2026-11-23-rad-diy-display-cover-stored-bikes-pardo  # WTB: Sep 18 2025 couldn't find a cover
+      - sig-fb-2026-11-23-rad-city5-display-plastic-protector-broke-bemis  # supporting pain only (not in wtb/diy)
+    do_not_count_as_sun01_support: true
+    decision:
+      state: RESOLVED
+      hold: WATCH
+      question: hold WATCH or KEEP_HUNTING (asked 2026-12-01)
+      decided: 2026-12-01
+      decided_by: Boss
+      resent: 2026-12-04
+      alert_user: false
+      gap_note: Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.
+      re_raise_only_if: New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.
+      pending_boss_decision: false   # tools/apply_score_overrides.py --alerts drops it from pending_boss_decisions
+
+launch_three:
+  - SOMO-RAD-SUN-01
+  - rad_basket_divider_organizer
+  - rad_ui_remote_display_clamp

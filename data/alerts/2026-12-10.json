@@ -1,0 +1,82 @@
+{
+  "ts": "2026-12-10T09:00:00-07:00",
+  "run_id": "weekday-2026-12-10",
+  "alert_user": true,
+  "reason": "important_source_status_change_amazon_ok_to_partial",
+  "summary": "ALERT (source only): Amazon (important source) changed OK→PARTIAL — curl HTTP 503 on 7/9 SERPs in both retry rounds, read via WebFetch fallback (2 UK-locale); amazon_product_pages OK→PARTIAL. No card status or score change; no card crossed above or dropped from WATCH; no new DESIGN gate; no teardown run (all eligible cards COMPLETE). All other important sources hold their 12-09 status (rad_oem, ebr_forum, electric_bike_report, youtube, etsy OK). rad_display_cover Boss decision RESOLVED (hold WATCH); no new buyer hitch-rack/rain ask → no re-raise. Long-standing states (Yotpo STALE d52, MakerWorld BLOCKED d45, Printables/eBay BLOCKED d53) already reported.",
+  "sources": [
+    {
+      "name": "rad_oem",
+      "status": "OK",
+      "note": "browser-UA 200 on all Rad URLs ~08:51 MST, no Cloudflare interstitial; 0 US flips, 0 price changes",
+      "alert_worthy": false
+    },
+    {
+      "name": "aventon_oem",
+      "status": "OK",
+      "note": "browser UA 200; 411 products (0 new), 4 IN->OOS flips none Path A",
+      "alert_worthy": false
+    },
+    {
+      "name": "amazon",
+      "status": "PARTIAL",
+      "note": "curl 503 on 7/9 SERPs in round 1 and round 2 (only passenger + Aventure basket readable); WebFetch fallback read the rest (5 US-locale, 2 UK-locale GBP); status change OK->PARTIAL after 7 OK days; 1-3* streak 0",
+      "alert_worthy": true
+    },
+    {
+      "name": "amazon_product_pages",
+      "status": "PARTIAL",
+      "note": "curl DP 200 on 1/3 (Line and Ride); Retrospec + base plate robot page, WebFetch fallback (base plate stock NEEDS DATA)",
+      "alert_worthy": true
+    },
+    {
+      "name": "etsy",
+      "status": "OK",
+      "note": "21/21 groups OK; 5 transient retries all succeeded (day 27)",
+      "alert_worthy": false
+    },
+    {
+      "name": "electric_bike_report",
+      "status": "OK",
+      "note": "browser UA 200, 100 items, 1 new (Yakima hitch-rack review, no Rad)",
+      "alert_worthy": false
+    },
+    {
+      "name": "youtube",
+      "status": "OK",
+      "note": "7/7 searches, 31/31 commentThreads; 0 newly posted",
+      "alert_worthy": false
+    }
+  ],
+  "amazon_blocked_streak": 0,
+  "amazon_partial_days": 1,
+  "amazon_serp_503_round1": 7,
+  "amazon_serp_503_round2": 7,
+  "aventon_help_blocked_days": 0,
+  "aventon_help_mode": "zendesk_help_center_api_only",
+  "fb_carry_source": "2026-12-07 (1 sig-fb-2026-12-07 + 3 retained sig-fb-2026-11-23 rad_display_cover rows; weekly FB 12-07 commit 68d049e)",
+  "lfmb_restock_days_in": 11,
+  "lfmb_oem_gap_override": "Boss 2026-11-30 oem_gap 0 re-applied via tools/apply_score_overrides.py; oem_gap_state oos_run_days 0",
+  "teardowns_done_today": [],
+  "pending_boss_decisions": [],
+  "rad_oem_cloudflare_tripwire": "no interstitial 12-10 (browser UA 200); last episode 12-08 (4th after 11-25, 12-01, 12-04) - always handled with plain curl UA, data complete, never BLOCKED; electric_bike_report browser UA 200 today",
+  "boss_message": "FYI, weekday-2026-12-10: no card status or score change (SUN-01 KEEP_HUNTING 100/0.48/83; rad_display_cover WATCH 93/0.3/83 — your 12-01 hold-WATCH decision is RESOLVED in config/score_overrides.yaml and honored, not pending; organizer DESIGN 60/0.6/47; clamp KEEP_HUNTING 60/0.42/51 — Boss LOCK holds; LFMB WATCH 48/0.48/40 with your 11-30 oem_gap 0 override re-applied via tools/apply_score_overrides.py, OOS run-days 0); no DESIGN gate change; no teardown today (every card with a teardown slot is COMPLETE); alert_user TRUE only for the Amazon source change below. (1) AMAZON PARTIAL (first non-OK day after 7 OK days): box curl (browser UA + cookie jar, no proxy/stealth) got HTTP 503 on 7/9 SERPs in round 1 and again in round 2 (3 attempts each) — accessories, organizer, cup holder, display cover, liner, cargo net, UI-remote-mount; passenger and Aventure 2 basket readable. DPs: Line and Ride curl 200; Retrospec + base plate got a 3.7 KB robot page 3x each. Fallback WebFetch read the 7 SERPs (5 US-locale; organizer + UI-remote-mount UK-locale/GBP → US prices NEEDS DATA) and the Retrospec DP (In Stock $119.99, 3.4★ (7) unchanged); base plate B0HHS1YVDK stock NEEDS DATA (non-US fetcher). 1–3★ BLOCKED streak 0 (DP low-star lane still readable); critical-reviews page curl 404; 0 first-seen named ASINs on the 2 curl-parsed SERPs. Nothing waits on Amazon; if curl stays dark I will keep the streak note per the tripwire (not BLOCKED, so no helper proposal). (2) Rad: 0 US flips, 0 US/CA price changes (catalogs byte-identical to 12-09), no Cloudflare interstitial (browser UA 200); US OOS 6 (RadRover rear rack $99 still OOS); 11-03 wave 29/31; LFMB IN $119 day 11; SFMB IN day 22; rack-mount Small Basket IN day 19; CA 46 OOS; Line and Ride Rad liner still unavailable (day 9). (3) Aventon 411 products, 0 new, 0 price changes, 4 IN→OOS flips (exact reversal of yesterday's 4 OOS→IN: fender stays, reflector, Thule child seat), none Path A; help via Zendesk API OK ('Aventure M Crankset & Chainring Install' new; drivetrain, not basket/fender). (4) Etsy OK day 27 (21/21; 5 transient retries all succeeded; 0 count changes, 0 first-seen Rad listings). EBR forum 0 new, 0 bumps; Electric Bike Report 1 new item (Yakima StepUp Swing 2 hitch-rack review, no Rad) → no display-cover re-raise; YouTube 0 newly posted (2 in / 2 out rank churn, older uploads; 0 comments dated since 12-09; 4 clamp searches 0 relevant). FB carry unchanged (weekly FB 12-07 set, byte-identical). Yotpo STALE day 52; MakerWorld BLOCKED day 45; Printables/eBay BLOCKED day 53 (fill-ins: known items only; one new non-clamp STL noted: 3dsearch 964557 Rad UI Remote headlight button). X SKIPPED by rule; Reddit retired.",
+  "ui_bot_note": "priority: true — weekday hunt 2026-12-10 files ready for Sheet ingest on bot/signal-hunt: data/signals/2026-12-10.jsonl + .csv (+ youtube_2026-12-10.jsonl); data/source_health/2026-12-10_weekday.csv + .json; data/scored/heat_2026-12-10.csv (+ data/scored/oem_gap_state.json updated: last_run weekday-2026-12-10, OOS run-days 0); data/opportunities/2026-12-10.csv + .jsonl; data/teardowns/2026-12-10.csv; data/invent/invent_candidates_2026-12-10.csv; data/alerts/2026-12-10.json. Changes vs 12-09: no card status, score or teardown_status deltas (12 cards; LFMB 48/0.48/40 WATCH and rad_display_cover 93/0.3/83 WATCH carried via config/score_overrides.yaml; display-cover Boss decision RESOLVED hold WATCH — pending_boss_decisions []). alert_user TRUE (source alert only): amazon and amazon_product_pages OK→PARTIAL (curl 503 on 7/9 SERPs in both retry rounds; WebFetch fallback read all 9, 2 UK-locale). Signals: 50 rows = 15 hunt + 4 carried FB rows (1 sig-fb-2026-12-07 + 3 sig-fb-2026-11-23 display-cover rows, byte-identical to 12-09) + 31 YouTube. All rows are in the Drive signals copy; the teardowns Drive copy includes sellers_json. Source health (27 sources): amazon OK→PARTIAL, amazon_product_pages OK→PARTIAL (consecutive_failures 1); makerworld BLOCKED 44→45; rad_yotpo STALE 51→52; printables/ebay BLOCKED 52→53; facebook_manual PARTIAL carried from the weekly FB 12-07 patch; everything else OK/SKIPPED as before. No Cloudflare interstitial (browser UA 200 on Rad/Aventon/EBR Report). Rad US: 0 flips, 0 US/CA price changes. Aventon 411 (0 new; 4 IN→OOS flips, none Path A). EBR Report 1 new non-Rad item. Amazon: 0 first-seen named ASINs on curl-parsed SERPs; 1–3★ streak 0.",
+  "user_alert_draft": "Rad hunt 2026-12-10: Amazon went PARTIAL (first non-OK day after 7 straight OK days). The box's curl got HTTP 503 on 7 of 9 SERPs in round 1 and again in round 2 (only passenger + Aventure 2 front basket readable) and a robot page on 2 of 3 product pages. I read the rest through the WebFetch fallback: 5 SERPs US-locale, 2 (organizer, UI-remote-mount) UK-locale/GBP, so US prices there are NEEDS DATA. No card, score or status changed and nothing is waiting on Amazon; 1–3★ blocked streak stays 0 (low-star lane readable via DP). Everything else quiet: Rad catalog 0 flips/0 price changes, Aventon 411, EBR forum 0 new, YouTube 0 newly posted, no new buyer posts. I'll tell you when curl reads Amazon again (or if it stays dark 3+ days).",
+  "resolved_boss_decisions": [
+    {
+      "state": "RESOLVED",
+      "hold": "WATCH",
+      "question": "hold WATCH or KEEP_HUNTING (asked 2026-12-01)",
+      "decided": "2026-12-01",
+      "decided_by": "Boss",
+      "resent": "2026-12-04",
+      "alert_user": false,
+      "gap_note": "Teardown gap - nobody sells a sealed display cover that tethers or locks on for hitch racks.",
+      "re_raise_only_if": "New buyer posts ask for hitch-rack or rain protection for the display. Competition changes alone are not a reason.",
+      "pending_boss_decision": false,
+      "opportunity_id": "opp-2aab8777",
+      "product_key": "rad_display_cover"
+    }
+  ]
+}

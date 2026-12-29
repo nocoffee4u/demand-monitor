@@ -1,0 +1,87 @@
+{
+  "ts": "2026-12-21T17:10:00Z",
+  "run_id": "weekly-fb-2026-12-21",
+  "alert_user": false,
+  "alert_reason": "",
+  "compared_to": "2026-12-14_fb",
+  "sources": [
+    {
+      "name": "fb_1654952334789041",
+      "status": "OK",
+      "detail": "Joined; 'New posts' chronological sort; post timestamps scrambled (dated via comments). ~35 top-level posts loaded back to ~Nov 14 (covers Dec 14-21; only 3 posts in window: 2 snow-ride posts + RR5 key-in-charge-port battery kill with rubber-plug side note). 0 in-window accessory demand hits.",
+      "group_name": "Rad Power Bikes Owners Community",
+      "group_id": "1654952334789041",
+      "cadence": "weekly",
+      "legacy_key": "facebook_rpboc",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "posts_loaded": 35,
+      "search_hits": null
+    },
+    {
+      "name": "fb_629167654165317",
+      "status": "OK",
+      "detail": "Joined; 'New posts' chronological sort; post timestamps hidden (dated via comments/permalinks). ~25 top-level posts loaded back to Aug/Sep 2026 (covers Dec 14-21; only 1 post in window: John Johnson Dec 17 RR6+ electrical). 0 accessory hits.",
+      "group_name": "Rad Power Bike Upgrades",
+      "group_id": "629167654165317",
+      "cadence": "weekly",
+      "legacy_key": "facebook_upgrades",
+      "url": "https://www.facebook.com/groups/629167654165317",
+      "posts_loaded": 25,
+      "search_hits": null
+    },
+    {
+      "name": "fb_860508022428626",
+      "status": "OK",
+      "detail": "Joined; 'New posts' chronological sort; ~40-45 top-level posts loaded back to ~Dec 3 (covers Dec 14-21). 1 weak transferable lead: Noam Osband (~Dec 13-14, Abound, ~5c) kickstand scratching patio (log-only). 0 flag-class hits.",
+      "group_name": "Aventon Bikes",
+      "group_id": "860508022428626",
+      "cadence": "weekly",
+      "legacy_key": "facebook_aventon",
+      "url": "https://www.facebook.com/groups/860508022428626",
+      "posts_loaded": 42,
+      "search_hits": null
+    },
+    {
+      "name": "fb_333458264803610",
+      "status": "PARTIAL",
+      "detail": "Joined; 'New posts' chronological sort; ~35 top-level posts loaded back to ~Dec 8 (PARTIAL vs ~60 target due to low feed volume; Dec 14-21 window covered). 2 weak in-window cockpit/mount posts (Bob Shuster ~Dec 15 mount setup 5r/14c; Perry Brake ~Dec 17 A3 riser + Lu RWin phone-holder bar-space comment 2r/8c). All 7 search buckets run (~4-7 undated results each, no recent sort): recurring cup-holder/basket/fender-rattle + 3D-print competitors (Albert Santiago ~Dec 12 TPU mud flap, Eric Stach head-tube phone holder, Louie Monge Etsy screen clips, John Ludke screen cover ask). 0 clear flag hits.",
+      "group_name": "Aventon Aventure Owners",
+      "group_id": "333458264803610",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "posts_loaded": 35,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_2677348212546303",
+      "status": "OK",
+      "detail": "Joined; weekly keyword pass across all 8 terms (clamp, clip, mount, cover, broken plastic, cracked, snapped, replacement part) sorted Most recent with timestamp hover (~5-11 posts checked per term). 0 hits in Dec 14-21 window (newest dated hit Dec 13 EU RR2 display unit, electrical; older Bemis/Chang/Wright/Shaw/Hall/Sherratt posts unchanged). No new UI remote/display clamp breaks.",
+      "group_name": "Rad Power Bike Troubleshooters",
+      "group_id": "2677348212546303",
+      "cadence": "weekly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "posts_loaded": null,
+      "search_hits": 0
+    },
+    {
+      "name": "fb_746195242754268",
+      "status": "NOT_DUE",
+      "detail": "monthly_watch; not due this week (ran 2026-12-07). Next due Mon 2027-01-04.",
+      "group_name": "eBikes All Brands Group",
+      "group_id": "746195242754268",
+      "cadence": "monthly",
+      "legacy_key": "",
+      "url": "https://www.facebook.com/groups/ebikesallbrandsgroup",
+      "posts_loaded": null,
+      "search_hits": null
+    },
+    {
+      "name": "facebook_groups",
+      "status": "OK",
+      "detail": "5/5 weekly read and Joined (4 OK + Aventure Owners PARTIAL on ~35/60 post count, Dec 14-21 window covered); All Brands monthly NOT_DUE (next 2027-01-04). 0 clear flag-class hits; 3 weak/supporting in-window log-only/WATCH posts (Aventure handlebar/phone cockpit chatter + Abound kickstand patio pad); near NOTHING_NEW, flag=false; no AUTH/checkpoint; alert_user=false",
+      "cadence": "weekly"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "theme-fb-2026-11-30",
+  "ts": "2026-11-30T17:30:00Z",
+  "window": "weekly-fb-2026-11-30",
+  "sources_readable": [
+    "fb_1654952334789041",
+    "fb_629167654165317",
+    "fb_860508022428626",
+    "fb_333458264803610",
+    "fb_2677348212546303"
+  ],
+  "sources_failed": [],
+  "nothing_new": false,
+  "compared_to": "2026-11-23_fb",
+  "notes": "Verdict NEAR NOTHING_NEW / PARTIAL: 3 weak WATCH themes, none flagged; alert_user=false. Personal Meta as Grant, read-only; no login/2FA/captcha/checkpoint; no SoMo page/account touched. 4 weekly groups Joined (Troubleshooters join not re-checked; search loaded). Monthly eBikes All Brands NOT_DUE (day 30, not first Monday; next due Mon 2026-12-07). All 5 weekly PARTIAL: ?sorting_setting=CHRONOLOGICAL only roughly newest-first on rpboc/Aventon Bikes/Aventure Owners and ignored on Upgrades (spam/reels); Aventon feeds virtualized (~17-20 posts loaded); search results relevance-ranked and mostly undated (Aventure Owners dates only in a trailing list, not matchable to posts); no permalinks captured. No in-window (Nov 23-30) accessory/pain post in any group: no display cover/visor/glare, phone mount, charge-port cap, basket securing, cup holder, rack adapter, fender rattle (dated) or broken-clip hits; no UI Remote clamp break confirmed (no new evidence for opp-55f52c35). Aventure Owners dated search hits possibly in window but unmatched: 'mount' 13 hours ago (candidates Brett Wollschlager AA3 motorcycle phone mount 8/4, Daryl Evans AA3 under-rear-rack Guardian Angel light mount 1/6, Jeff Lehman hitch mount 22/15 most likely, Desmond Mascarenas-Prince rear-rack folding lock 10/16, CJ Jenista AA3 front rack mount points 7/3/1); 'fender' 5 days ago (Chris Pratt AA3 fenders removed for winter 51/45, or Jeff Crocker). Log only: rpboc ~16 battery/electrical/brake/drivetrain posts in window; pre-window Catriona Drake UK large front basket (repeat), Ryan RL RadRunner Max/RadWagon 5 kickstand exploded + Rad OOS (repeat), Mary McNiff Wiggin fire-safety boxes for 4 bikes. Upgrades Rando Rama Rover 6+ HS plastic battery terminal block broke in 2 places (~Nov 8-10, out of window, battery - not a SKU), Roger Conard cadence-sensor part question. Troubleshooters Stacy Charlton RR6 front basket cable routing rub (5/12), Sar Ah under-rack headlight because basket blocks light (5), Ronald Stern bar-end mirror (6) - all undated. Aventon Bikes Linda Sherman selling Pace 500.3 rack+fenders (1 reaction, undated), Roberto Torres battery wake-up button part, Ed Miller battery safety (~Nov 13-16), Matt Bush Aventure 3 water riding/warranty (5/2). Aventure Owners Adam Jay winter studded tires (127/34), Roberto Torres battery wake button (18/44, ~6d), Tannus tube size; search: Adam Campbell pizza-rack hole pattern/modular baskets (5/13, undated), John Ludke control-screen protector/cover (2/8, undated, likely old), Scott Finchum printed parts (27/7, 2024-25), visor hits were helmet visors. Weekday signals 2026-11-30: 7 sig-fb-2026-11-30-* rows replace 6 carried sig-fb-2026-11-23 rows; the 3 sig-fb-2026-11-23 rad_display_cover rows are retained because the rad_display_cover card (opp-2aab8777) and config/score_overrides.yaml cite them.",
+  "themes": [
+    {
+      "label": "Aventure-2 fender vibration/rattle (repeat; Aventon first-party WATCH)",
+      "tag": "Aventon",
+      "gist": "Aventure Owners 'fender' search: Jeff Crocker, A2 fender vibration noise at certain speeds, annoying, any fix? (4 reactions, 12 comments). Date undetermined: one '5 days ago' (~Nov 25) date in the search's trailing date list could not be matched to a post; list order suggests Crocker's post is older (likely the Oct 9 thread). Repeat of the prior A2 fender-vibration theme (11-02). Supports fender-clip/rattle config-only WATCH (Grant personally felt A2 fender rattle). Weak, not flagged.",
+      "url": "https://www.facebook.com/groups/aventureowners",
+      "relevance": "watch",
+      "signal_ids": [
+        "sig-fb-2026-11-30-aventure2-fender-vibration-crocker"
+      ]
+    },
+    {
+      "label": "Rad small plastic part breaks / replacement asks (undated; WATCH/log)",
+      "tag": "Rad",
+      "gist": "Troubleshooters keyword pass, all UNDATED (none confirmed in Nov 23-30): Tiff Chang LCD display plastic mount cracked, screen tilts down, wants cheap off-brand mount (count 10); Bud Fletcher RR 6plus bracket/clamp broke, where to get a replacement (1/9); Ken Kaye Rad Runner missing black nut cover cap right rear (2/14); Livee LooWho Expand 5 shifter plastic broke off (2/12); Don Cornelius snapped Rad mirror above ball joint, what glue (4/38). Counts are bare numbers in search results (meaning unclear). Repeat-type of 11-02 T2. UI Remote clamp: none confirmed in window (Fletcher's clamp is unspecified and undated; no new evidence for opp-55f52c35). WATCH/log only.",
+      "url": "https://www.facebook.com/groups/2677348212546303",
+      "relevance": "watch",
+      "signal_ids": [
+        "sig-fb-2026-11-30-rad-lcd-display-mount-cracked-chang",
+        "sig-fb-2026-11-30-rad-rr6plus-bracket-clamp-broke-fletcher",
+        "sig-fb-2026-11-30-radrunner-missing-nut-cover-cap-kaye",
+        "sig-fb-2026-11-30-rad-expand5-shifter-plastic-broke-loowho",
+        "sig-fb-2026-11-30-rad-mirror-snapped-cornelius"
+      ]
+    },
+    {
+      "label": "Pre-window Rad supporting asks (console band; hitch-rack covers already logged)",
+      "tag": "Rad",
+      "gist": "rpboc, pre-window by feed order (~Nov 16-22, not opened): Zachary A. C. Herman RadRunner Plus center console rubber retaining band broken, wants third-party replacement (repeat of 11-23; counts not captured). Robert W Wengrod hitch-rack covers for 2 bikes seen again - already flagged 11-23 and now evidence for the rad_display_cover WATCH card (Boss 2026-11-30); not re-flagged, no new signal. Supporting only.",
+      "url": "https://www.facebook.com/groups/rpboc",
+      "relevance": "watch",
+      "signal_ids": [
+        "sig-fb-2026-11-30-radrunner-plus-console-retaining-band-herman",
+        "sig-fb-2026-11-23-rad-display-cover-hitch-rack-wengrod"
+      ]
+    }
+  ]
+}
